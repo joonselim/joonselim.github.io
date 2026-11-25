@@ -28,9 +28,7 @@ The problem is that it checks only the path text, not where the path really lead
 
 So airlift first moves a symbolic link into Media. Then it moves a file through that link. The path text still starts with Media, so the check passes. But the file lands in `/var/tmp`, outside Media.
 
-<figure class="post-figure">
-  <img src="{{ '/assets/posts/ios-flaw-exposing-crypto-wallet-keys/path-escape.png' | relative_url }}" alt="Sketch: a file moves into a symbolic link inside Media. The path text /var/mobile/Media/link/file passes the check, but the link points outside, so the file ends up in /var/tmp">
-</figure>
+{% include figures/ios-flaw-path-escape.svg %}
 
 ---
 

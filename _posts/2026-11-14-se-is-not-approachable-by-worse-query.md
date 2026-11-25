@@ -13,9 +13,7 @@ Apple Pay cards live in the Secure Element (SE). The SE is a separate chip with 
 
 worse_query reaches files. So it can't reach the SE.
 
-<figure class="post-figure">
-  <img src="{{ '/assets/posts/se-is-not-approachable-by-worse-query/se-hce-crypto.png' | relative_url }}" alt="Sketch: worse_query cannot reach the key in the SE chip. It can read the key in an HCE bank app's files, but that key expires soon. It can read a seed phrase in a crypto wallet app's files, and that never expires">
-</figure>
+{% include figures/worse-query-se-hce-crypto.svg %}
 
 ## HCE case
 

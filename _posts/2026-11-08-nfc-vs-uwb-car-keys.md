@@ -13,9 +13,7 @@ Today, let's look at NFC and UWB.
 
 ## NFC vs UWB
 
-<figure class="post-figure">
-  <img src="{{ '/assets/posts/industry-notes-02/nfc-vs-uwb.png' | relative_url }}" alt="Sketch: with NFC you tap the phone at the door handle at very short range, with UWB BLE checks the key and UWB measures the distance while the phone stays in your pocket">
-</figure>
+{% include figures/nfc-vs-uwb-car-keys-compare.svg %}
 
 | | NFC | UWB (passive entry) |
 |---|---|---|

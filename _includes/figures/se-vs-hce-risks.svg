@@ -1,0 +1,35 @@
+<figure class="fig">
+  <svg viewBox="0 0 520 190" role="img" aria-label="Three HCE risks: key theft from app memory, Face ID checked by the app instead of the chip, and security that differs from bank to bank">
+    <path class="ln-m" d="M170 8V184M350 8V184"/>
+
+    <text class="t-b" x="0" y="20">Key theft</text>
+    <text class="t-m" x="75" y="50" text-anchor="middle">malware</text>
+    <path class="ln dash" d="M75 56V74"/><path class="head" d="M75 82l-4 -8h8z"/>
+    <rect class="box" x="0" y="84" width="152" height="44" rx="6"/>
+    <text x="76" y="111" text-anchor="middle">key in app memory</text>
+    <text class="t-m" x="0" y="158">jailbreak or malware</text>
+    <text class="t-m" x="0" y="176">can read the key</text>
+
+    <text class="t-b" x="184" y="20">Face ID bypass</text>
+    <rect class="box-m" x="226" y="38" width="76" height="30" rx="4"/>
+    <text class="t-m" x="264" y="58" text-anchor="middle">Face ID</text>
+    <text class="t-m" x="264" y="84" text-anchor="middle">skipped</text>
+    <rect class="box" x="184" y="92" width="56" height="36" rx="6"/>
+    <text x="212" y="115" text-anchor="middle">App</text>
+    <rect class="box" x="288" y="92" width="52" height="36" rx="6"/>
+    <text x="314" y="115" text-anchor="middle">Pay</text>
+    <path class="ln" d="M240 110H280"/><path class="head" d="M286 110l-8 -4v8z"/>
+    <text class="t-m" x="184" y="158">the app checks Face ID,</text>
+    <text class="t-m" x="184" y="176">not the chip</text>
+
+    <text class="t-b" x="364" y="20">Not Apple's code</text>
+    <rect class="box" x="364" y="50" width="48" height="48" rx="6"/>
+    <rect class="box" x="418" y="50" width="48" height="48" rx="6"/>
+    <rect class="box-a" x="472" y="50" width="48" height="48" rx="6"/>
+    <text class="t-m" x="388" y="116" text-anchor="middle">Bank A</text>
+    <text class="t-m" x="442" y="116" text-anchor="middle">Bank B</text>
+    <text class="t-a" x="496" y="116" text-anchor="middle">Bank C</text>
+    <text class="t-m" x="364" y="158">each app sets its</text>
+    <text class="t-m" x="364" y="176">own security level</text>
+  </svg>
+</figure>

@@ -150,7 +150,7 @@
       if (mode === 'fields') {
         code.innerHTML = FIELD_KEYS.map(([k, name, color]) => {
           const v = k === 'header' ? EVENT.header : k === 'primary' ? EVENT.primary : EVENT[k][0];
-          return `<span style="color:${color}">"${name}"</span>: [{ "label": "${esc(v[0])}", "value": "${esc(v[1])}" }${k === 'secondary' || k === 'auxiliary' ? ', …' : ''}]`;
+          return `<span class="wn-key" style="--c:${color}">"${name}"</span>: [{ "label": "${esc(v[0])}", "value": "${esc(v[1])}" }${k === 'secondary' || k === 'auxiliary' ? ', …' : ''}]`;
         }).join(',\n');
       } else {
         code.innerHTML = `<span class="wn-k">"semantics"</span>: {\n` + Object.entries(TAGS).map(([name, t]) =>

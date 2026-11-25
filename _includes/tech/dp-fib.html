@@ -1,0 +1,46 @@
+<link rel="stylesheet" href="{{ '/assets/widgets/dp.css' | relative_url }}">
+<figure class="dp dp-fib" data-dp-fib>
+  <svg viewBox="0 0 660 300" role="img" aria-label="Recursion tree of fib(5). fib(3) is computed 2 times and fib(2) 3 times.">
+    <g class="dp-edges">
+      <line x1="330" y1="30" x2="180" y2="90"/><line x1="330" y1="30" x2="500" y2="90"/>
+      <line x1="180" y1="90" x2="100" y2="150"/><line x1="180" y1="90" x2="260" y2="150"/>
+      <line x1="500" y1="90" x2="440" y2="150"/><line x1="500" y1="90" x2="560" y2="150"/>
+      <line x1="100" y1="150" x2="55" y2="210"/><line x1="100" y1="150" x2="145" y2="210"/>
+      <line x1="260" y1="150" x2="230" y2="210"/><line x1="260" y1="150" x2="290" y2="210"/>
+      <line x1="440" y1="150" x2="410" y2="210"/><line x1="440" y1="150" x2="470" y2="210"/>
+      <line x1="55" y1="210" x2="30" y2="270"/><line x1="55" y1="210" x2="80" y2="270"/>
+    </g>
+    <g class="dp-nodes">
+      <g><circle cx="330" cy="30" r="19"/><text x="330" y="30">f5</text></g>
+      <g><circle cx="180" cy="90" r="19"/><text x="180" y="90">f4</text></g>
+      <g class="rep3"><circle cx="500" cy="90" r="19"/><text x="500" y="90">f3</text></g>
+      <g class="rep3"><circle cx="100" cy="150" r="19"/><text x="100" y="150">f3</text></g>
+      <g class="rep2"><circle cx="260" cy="150" r="19"/><text x="260" y="150">f2</text></g>
+      <g class="rep2"><circle cx="440" cy="150" r="19"/><text x="440" y="150">f2</text></g>
+      <g><circle cx="560" cy="150" r="19"/><text x="560" y="150">f1</text></g>
+      <g class="rep2"><circle cx="55" cy="210" r="19"/><text x="55" y="210">f2</text></g>
+      <g><circle cx="145" cy="210" r="19"/><text x="145" y="210">f1</text></g>
+      <g><circle cx="230" cy="210" r="19"/><text x="230" y="210">f1</text></g>
+      <g><circle cx="290" cy="210" r="19"/><text x="290" y="210">f0</text></g>
+      <g><circle cx="410" cy="210" r="19"/><text x="410" y="210">f1</text></g>
+      <g><circle cx="470" cy="210" r="19"/><text x="470" y="210">f0</text></g>
+      <g><circle cx="30" cy="270" r="19"/><text x="30" y="270">f1</text></g>
+      <g><circle cx="80" cy="270" r="19"/><text x="80" y="270">f0</text></g>
+    </g>
+  </svg>
+  <div class="dp-legend">
+    <span><i class="rep3"></i>f3, computed 2 times</span>
+    <span><i class="rep2"></i>f2, computed 3 times</span>
+  </div>
+  <p class="dp-sub">With DP, store each answer in a table and fill it once, left to right:</p>
+  <div class="dp-row">
+    <div class="dp-col"><span>f0</span><b>0</b></div>
+    <div class="dp-col"><span>f1</span><b>1</b></div>
+    <div class="dp-col rep2"><span>f2</span><b>1</b></div>
+    <div class="dp-col rep3"><span>f3</span><b>2</b></div>
+    <div class="dp-col"><span>f4</span><b>3</b></div>
+    <div class="dp-col"><span>f5</span><b>5</b></div>
+  </div>
+  <figcaption>Each cell is the sum of the two cells before it.</figcaption>
+</figure>
+<script src="{{ '/assets/widgets/dp.js' | relative_url }}" defer></script>

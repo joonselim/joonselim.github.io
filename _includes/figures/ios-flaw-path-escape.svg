@@ -1,0 +1,26 @@
+<figure class="fig">
+<svg viewBox="0 0 500 232" role="img" aria-label="A file moves into a symbolic link inside Media. The path text /var/mobile/Media/link/file passes the check, but the link points outside, so the file ends up in /var/tmp">
+  <rect class="box" x="10" y="10" width="250" height="32"/>
+  <text class="t-mono" x="22" y="31">/var/mobile/Media/link/file</text>
+  <text class="t-m" x="272" y="31">starts with Media, so it passes</text>
+  <line class="ln-m dash" x1="203" y1="42" x2="203" y2="105"/>
+  <path class="head-m" d="M199,105 L207,105 L203,113 Z"/>
+  <rect class="box-m" x="10" y="70" width="270" height="120"/>
+  <text class="t-m" x="22" y="90">Media</text>
+  <rect class="box" x="30" y="120" width="56" height="36"/>
+  <text x="58" y="143" text-anchor="middle">file</text>
+  <line class="ln" x1="86" y1="138" x2="140" y2="138"/>
+  <path class="head" d="M140,134 L148,138 L140,142 Z"/>
+  <rect class="box" x="148" y="113" width="110" height="50"/>
+  <text class="t-b" x="203" y="143" text-anchor="middle">link</text>
+  <line class="ln-a" x1="258" y1="138" x2="344" y2="138"/>
+  <path class="head-a" d="M344,134 L352,138 L344,142 Z"/>
+  <text class="t-m t-a" x="316" y="128" text-anchor="middle">outside</text>
+  <rect class="box-a" x="352" y="98" width="138" height="90"/>
+  <text class="t-mono" x="421" y="122" text-anchor="middle">/var/tmp</text>
+  <rect class="box" x="393" y="136" width="56" height="36"/>
+  <text x="421" y="159" text-anchor="middle">file</text>
+  <text class="t-m" x="145" y="218" text-anchor="middle">What the check sees</text>
+  <text class="t-m" x="421" y="218" text-anchor="middle">Where the file lands</text>
+</svg>
+</figure>

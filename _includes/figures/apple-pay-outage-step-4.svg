@@ -1,0 +1,24 @@
+<figure class="fig">
+<svg viewBox="0 30 510 136" role="img" aria-label="Safari sends the validation URL to the shop server, the shop server asks Apple's paymentSession for a session with its merchant cert, Apple does not answer and it times out, so the payment sheet never opens">
+  <text class="t-m" x="157" y="50" text-anchor="middle">3. validation URL</text>
+  <text class="t-m t-a" x="342" y="50" text-anchor="middle">4. ask for a session</text>
+  <rect class="box" x="10" y="60" width="110" height="80"/>
+  <text class="t-b" x="65" y="92" text-anchor="middle">Safari</text>
+  <text class="t-m" x="65" y="114" text-anchor="middle">sheet never</text>
+  <text class="t-m" x="65" y="130" text-anchor="middle">opens</text>
+  <line class="ln" x1="120" y1="75" x2="187" y2="75"/>
+  <path class="head" d="M187,71 L195,75 L187,79 Z"/>
+  <rect class="box" x="195" y="60" width="110" height="80"/>
+  <text class="t-b" x="250" y="92" text-anchor="middle">Shop server</text>
+  <text class="t-m" x="250" y="114" text-anchor="middle">merchant cert</text>
+  <line class="ln-a" x1="305" y1="75" x2="372" y2="75"/>
+  <path class="head-a" d="M372,71 L380,75 L372,79 Z"/>
+  <rect class="box-a" x="380" y="60" width="124" height="80"/>
+  <text class="t-b" x="442" y="92" text-anchor="middle">Apple</text>
+  <text class="t-mono t-m" x="442" y="114" text-anchor="middle">/paymentSession</text>
+  <line class="ln-m dash" x1="380" y1="125" x2="313" y2="125"/>
+  <path class="head-m" d="M313,121 L305,125 L313,129 Z"/>
+  <text class="t-m" x="342" y="157" text-anchor="middle">no answer, timeout</text>
+</svg>
+<figcaption>Suspected break: step 4. Tap to pay in stores does not use this call.</figcaption>
+</figure>

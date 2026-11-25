@@ -42,7 +42,7 @@ There are two common fixes:
 - **Chaining**: each bucket holds a list. Colliding keys line up in the same bucket.
 - **Linear probing**: each bucket holds one key. If it's taken, try the next bucket.
 
-Try both below. Insert keys, find them, delete them, and watch the orange collisions.
+Try both below. Insert keys, find them, delete them, and watch where keys collide.
 
 {% include tech/hash-table.html kind="table" %}
 

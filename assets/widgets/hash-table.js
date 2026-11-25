@@ -292,7 +292,7 @@
     }));
 
     reset();
-    log('Type a key and press <b>Insert</b>, or add random fruits. Watch for orange: that is a collision.');
+    log('Type a key and press <b>Insert</b>, or add random fruits. A bucket with a bold outline is a collision.');
   }
 
   /* ---------- 3. distribution ---------- */

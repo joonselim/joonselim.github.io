@@ -1,0 +1,25 @@
+<figure class="fig">
+  <svg viewBox="0 0 520 270" role="img" aria-label="With SE the key sits in a separate chip that iOS can only send requests to. With HCE it sits inside a bank app on iOS, where malware can reach it">
+    <text class="t-b" x="125" y="20" text-anchor="middle">SE</text>
+    <rect class="box" x="20" y="34" width="210" height="206" rx="18"/>
+    <rect class="box-m" x="40" y="52" width="170" height="48" rx="4"/>
+    <text x="125" y="81" text-anchor="middle">iOS (hacked)</text>
+    <path class="ln" d="M125 100V140"/><path class="head" d="M125 148l-4 -8h8z"/>
+    <text class="t-m" x="133" y="128">requests only</text>
+    <rect class="box-a" x="40" y="150" width="170" height="70" rx="4"/>
+    <text class="t-b" x="125" y="180" text-anchor="middle">SE chip</text>
+    <text class="t-m" x="125" y="200" text-anchor="middle">payment key</text>
+    <text class="t-m" x="125" y="262" text-anchor="middle">the key stays in the chip</text>
+
+    <text class="t-b" x="395" y="20" text-anchor="middle">HCE</text>
+    <rect class="box" x="290" y="34" width="210" height="206" rx="18"/>
+    <rect class="box-m" x="310" y="52" width="170" height="168" rx="4"/>
+    <text x="395" y="76" text-anchor="middle">iOS (hacked)</text>
+    <path class="ln dash" d="M395 84V114"/><path class="head" d="M395 122l-4 -8h8z"/>
+    <text class="t-m" x="403" y="106">can reach it</text>
+    <rect class="box" x="330" y="124" width="130" height="76" rx="4"/>
+    <text class="t-b" x="395" y="156" text-anchor="middle">Bank app</text>
+    <text class="t-m" x="395" y="176" text-anchor="middle">payment key</text>
+    <text class="t-m" x="395" y="262" text-anchor="middle">the key sits in app memory</text>
+  </svg>
+</figure>

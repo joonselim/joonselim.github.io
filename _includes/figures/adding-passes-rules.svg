@@ -1,0 +1,27 @@
+<figure class="fig">
+  <svg viewBox="0 0 520 170" role="img" aria-label="Three rules: add it once with one tap, add connecting boarding passes together, and never nag after someone says not now">
+    <path class="ln-m" d="M170 8V164M350 8V164"/>
+
+    <text class="t-b" x="0" y="20">Add it once</text>
+    <rect class="box" x="0" y="64" width="158" height="38" rx="8"/>
+    <text x="79" y="88" text-anchor="middle">Add to Apple Wallet</text>
+    <text class="t-m" x="0" y="150">one tap, done</text>
+
+    <text class="t-b" x="184" y="20">Add it together</text>
+    <path class="ln" d="M190 44h-6v86h6"/>
+    <rect class="box" x="196" y="44" width="134" height="38" rx="6"/>
+    <text class="t-mono" x="263" y="68" text-anchor="middle">SFO → DEN</text>
+    <rect class="box" x="196" y="92" width="134" height="38" rx="6"/>
+    <text class="t-mono" x="263" y="116" text-anchor="middle">DEN → JFK</text>
+    <text class="t-m" x="184" y="150">both legs in one step</text>
+
+    <text class="t-b" x="364" y="20">Never nag</text>
+    <rect class="box" x="364" y="40" width="156" height="90" rx="10"/>
+    <text x="442" y="66" text-anchor="middle">Add your ticket</text>
+    <text x="442" y="84" text-anchor="middle">to Wallet?</text>
+    <path class="ln" d="M364 98H520M442 98V130"/>
+    <text class="t-a t-b" x="403" y="119" text-anchor="middle">Not now</text>
+    <text x="481" y="119" text-anchor="middle">Add</text>
+    <text class="t-m" x="364" y="150">said no? don't ask again</text>
+  </svg>
+</figure>

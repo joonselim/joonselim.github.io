@@ -1,0 +1,26 @@
+<figure class="fig">
+  <svg viewBox="0 0 520 200" role="img" aria-label="With NFC you tap the phone at the door handle at very short range. With UWB, BLE checks the key and UWB measures the distance while the phone stays in your pocket">
+    <path class="ln-m dash" d="M260 6V194"/>
+
+    <text class="t-b" x="0" y="20">NFC</text>
+    <rect class="box" x="0" y="36" width="236" height="110" rx="10"/>
+    <text class="t-m" x="12" y="56">car door</text>
+    <rect class="box" x="150" y="94" width="66" height="12" rx="6"/>
+    <text class="t-m" x="183" y="124" text-anchor="middle">handle</text>
+    <rect class="box" x="110" y="74" width="30" height="52" rx="5"/>
+    <text class="t-m" x="102" y="104" text-anchor="end">iPhone</text>
+    <text class="t-m" x="0" y="170">tap the phone at the handle</text>
+    <text class="t-m" x="0" y="188">a few cm, and you act</text>
+
+    <text class="t-b" x="284" y="20">UWB</text>
+    <rect class="box" x="284" y="80" width="96" height="44" rx="8"/>
+    <text x="332" y="107" text-anchor="middle">Car</text>
+    <rect class="box" x="476" y="76" width="30" height="52" rx="5"/>
+    <text class="t-m" x="491" y="64" text-anchor="middle">iPhone</text>
+    <path class="ln dash" d="M384 92Q428 50 470 90"/><path class="head" d="M474 94l-9 -1l5 -7z"/>
+    <text class="t-m" x="404" y="56" text-anchor="middle">BLE: check key</text>
+    <path class="ln-a" d="M380 142H476M380 136V148M476 136V148"/>
+    <text class="t-a" x="428" y="162" text-anchor="middle">UWB: how far?</text>
+    <text class="t-m" x="284" y="188">phone stays in your pocket</text>
+  </svg>
+</figure>

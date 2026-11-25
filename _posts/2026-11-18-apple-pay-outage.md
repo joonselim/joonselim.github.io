@@ -36,9 +36,7 @@ Here is the online flow, from Apple's [debugging guide](https://developer.apple.
 
 I think step 4 broke. If Apple does not answer here, the sheet never opens. The user sees a spinner, then a timeout.
 
-<figure class="post-figure">
-  <img src="{{ '/assets/posts/apple-pay-outage/step-4.png' | relative_url }}" alt="Sketch: Safari sends the validation URL to the shop server, the shop server asks Apple's paymentSession for a session with its merchant cert, Apple does not answer and it times out, so the payment sheet never opens">
-</figure>
+{% include figures/apple-pay-outage-step-4.svg %}
 
 ---
 

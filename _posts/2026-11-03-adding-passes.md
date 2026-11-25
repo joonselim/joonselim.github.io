@@ -8,9 +8,7 @@ redirect_from:
 
 There are four ways a pass gets into Wallet, and Apple's [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/wallet) have a rule for each one.
 
-<figure class="post-figure">
-  <img src="{{ '/assets/posts/wallet-notes-02/ways.png' | relative_url }}" alt="Sketch of four ways a pass gets into Wallet: in the app with one tap, from the web or another device with one suggestion, automatically after saying yes once, and from an email or web page with an Add to Apple Wallet badge">
-</figure>
+{% include figures/adding-passes-ways.svg %}
 
 ## One tap
 
@@ -38,8 +36,6 @@ Once the pass is in Wallet, the app can offer a link that jumps right to it, lik
 
 Add it once, add it together, and never nag. Most of these rules are about getting the pass to people without getting in their way.
 
-<figure class="post-figure">
-  <img src="{{ '/assets/posts/wallet-notes-02/rules.png' | relative_url }}" alt="Sketch of three rules: add it once with one tap, add connecting boarding passes together, and never nag after someone says not now">
-</figure>
+{% include figures/adding-passes-rules.svg %}
 
 **Video:** [Wallet Notes 02 on YouTube](https://youtube.com/shorts/g2HgOZN8Gto)

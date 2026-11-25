@@ -113,17 +113,10 @@
   }
 
   // hand-drawn rectangle, like the video
-  function roughRect(x, y, w, h, seed) {
-    const r = rng(seed);
-    const line = (x1, y1, x2, y2) => {
-      const len = Math.hypot(x2 - x1, y2 - y1), j = Math.min(2.5, len * .012);
-      const nx = -(y2 - y1) / len, ny = (x2 - x1) / len, bow = (r() - .5) * Math.min(5, len * .02);
-      const mx = (x1 + x2) / 2 + nx * bow, my = (y1 + y2) / 2 + ny * bow;
-      const sx = x1 + (r() - .5) * j, sy = y1 + (r() - .5) * j;
-      const ex = x2 + (r() - .5) * j + (x2 - x1) / len * 2, ey = y2 + (r() - .5) * j + (y2 - y1) / len * 2;
-      return `M${sx.toFixed(1)},${sy.toFixed(1)} Q${mx.toFixed(1)},${my.toFixed(1)} ${ex.toFixed(1)},${ey.toFixed(1)}`;
-    };
-    return [line(x, y, x + w, y), line(x + w, y, x + w, y + h), line(x + w, y + h, x, y + h), line(x, y + h, x, y)].join(' ');
+  // Plain rectangle outline around a highlighted part (seed kept for the call sites).
+  function roughRect(x, y, w, h) {
+    const f = (n) => n.toFixed(1);
+    return `M${f(x)},${f(y)} H${f(x + w)} V${f(y + h)} H${f(x)} Z`;
   }
 
   function init(root) {

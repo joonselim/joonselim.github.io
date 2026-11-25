@@ -1,0 +1,27 @@
+<figure class="fig">
+<svg viewBox="0 0 500 212" role="img" aria-label="worse_query cannot reach the key in the SE chip. It can read the key in an HCE bank app's files, but that key expires soon. It can read a seed phrase in a crypto wallet app's files, and that never expires">
+  <text class="t-mono t-b" x="250" y="24" text-anchor="middle">worse_query</text>
+  <line class="ln-m dash" x1="215" y1="34" x2="95" y2="98"/>
+  <text class="t-m" x="146" y="60" text-anchor="end">can't reach</text>
+  <line class="ln" x1="250" y1="34" x2="250" y2="100"/>
+  <path class="head" d="M246,100 L254,100 L250,108 Z"/>
+  <text class="t-m" x="257" y="70">reads</text>
+  <line class="ln-a" x1="285" y1="34" x2="408" y2="100"/>
+  <path class="head-a" d="M406.1,103.5 L415.1,103.7 L409.9,96.5 Z"/>
+  <text class="t-m t-a" x="362" y="58">reads</text>
+  <rect class="box-m" x="168" y="82" width="324" height="120"/>
+  <text class="t-m" x="180" y="98">app files</text>
+  <rect class="box" x="15" y="108" width="140" height="84"/>
+  <text class="t-b" x="85" y="136" text-anchor="middle">SE chip</text>
+  <text class="t-m" x="85" y="158" text-anchor="middle">separate chip,</text>
+  <text class="t-m" x="85" y="175" text-anchor="middle">not a file</text>
+  <rect class="box" x="180" y="108" width="140" height="84"/>
+  <text class="t-b" x="250" y="136" text-anchor="middle">Bank app (HCE)</text>
+  <text class="t-m" x="250" y="158" text-anchor="middle">key (LUK)</text>
+  <text class="t-m" x="250" y="175" text-anchor="middle">expires soon</text>
+  <rect class="box-a" x="345" y="108" width="140" height="84"/>
+  <text class="t-b" x="415" y="136" text-anchor="middle">Crypto wallet</text>
+  <text class="t-m t-a" x="415" y="158" text-anchor="middle">seed phrase</text>
+  <text class="t-m t-a" x="415" y="175" text-anchor="middle">never expires</text>
+</svg>
+</figure>
