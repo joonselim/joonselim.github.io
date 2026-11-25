@@ -4,7 +4,7 @@ category: project
 description: An industry book our team made for the Duke MBA Tech Club, to look at tech at the overview, industry and company level.
 ---
 
-Our team, the Industry Tech Cabinet, made an [industry book](https://fuquatechindustry.vercel.app/) for the Duke MBA Tech Club. I tried to make it so that someone new to tech can look at it at three levels: overview, industry, and company.
+Our team, the Industry Tech Cabinet ([Inseok Lee](https://www.linkedin.com/in/inseok-lee-v1/) and I), made an [industry book](https://fuquatechindustry.vercel.app/) for the Duke MBA Tech Club. I tried to make it so that someone new to tech can look at it at three levels: overview, industry, and company.
 
 <figure class="post-figure">
   <img src="{{ '/assets/posts/industry-book/map.jpg' | relative_url }}" alt="The Tech Industry Map page of the Industry Book">
