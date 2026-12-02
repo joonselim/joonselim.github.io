@@ -1,0 +1,33 @@
+<figure class="fig">
+  <svg viewBox="0 0 600 250" role="img" aria-label="Photo, then Claude pass 1 gives corners and a draft, then the server finds the paper from pixels, then scans it flat, then Claude pass 2 checks and fixes it, then it is saved">
+    <rect class="box" x="20" y="20" width="150" height="70" rx="4"/>
+    <text class="t-b" x="95" y="50" text-anchor="middle">photo</text>
+    <text class="t-m" x="95" y="70" text-anchor="middle">one or more receipts</text>
+    <path class="ln" d="M170 55H218"/><path class="head" d="M226 55l-8 -4v8z"/>
+
+    <rect class="box-a" x="226" y="20" width="150" height="70" rx="4"/>
+    <text class="t-b t-a" x="301" y="50" text-anchor="middle">Claude, pass 1</text>
+    <text class="t-m" x="301" y="70" text-anchor="middle">rough corners + draft</text>
+    <path class="ln" d="M376 55H424"/><path class="head" d="M432 55l-8 -4v8z"/>
+
+    <rect class="box" x="432" y="20" width="150" height="70" rx="4"/>
+    <text class="t-b" x="507" y="50" text-anchor="middle">find the paper</text>
+    <text class="t-m" x="507" y="70" text-anchor="middle">bright, colorless pixels</text>
+
+    <path class="ln" d="M507 90V125H95V152"/><path class="head" d="M95 160l-4 -8h8z"/>
+
+    <rect class="box" x="20" y="160" width="150" height="70" rx="4"/>
+    <text class="t-b" x="95" y="190" text-anchor="middle">scan</text>
+    <text class="t-m" x="95" y="210" text-anchor="middle">flatten, remove shadows</text>
+    <path class="ln" d="M170 195H218"/><path class="head" d="M226 195l-8 -4v8z"/>
+
+    <rect class="box-a" x="226" y="160" width="150" height="70" rx="4"/>
+    <text class="t-b t-a" x="301" y="190" text-anchor="middle">Claude, pass 2</text>
+    <text class="t-m" x="301" y="210" text-anchor="middle">check the scan, fix data</text>
+    <path class="ln" d="M376 195H424"/><path class="head" d="M432 195l-8 -4v8z"/>
+
+    <rect class="box" x="432" y="160" width="150" height="70" rx="4"/>
+    <text class="t-b" x="507" y="190" text-anchor="middle">save</text>
+    <text class="t-m" x="507" y="210" text-anchor="middle">scan + table</text>
+  </svg>
+</figure>
