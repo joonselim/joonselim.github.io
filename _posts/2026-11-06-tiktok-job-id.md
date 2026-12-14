@@ -1,10 +1,12 @@
 ---
-title: "When was this TikTok job posted?"
+title: "When was this TikTok job posted? (Snowflake ID)"
 category: project
 description: A small tool that reads the posting time out of a lifeattiktok.com job ID.
 ---
 
 It was May 1, and I still didn't have an internship. TikTok kept posting internship roles, but lifeattiktok.com doesn't show when a job went up. An old posting and a new one look the same.
+
+Why does this matter? It's not a secret anymore: you should apply within 24 hours of a posting going up. Really, within the first hour or two if you can.
 
 So I made a [small tool](https://joonselim.github.io/tiktok_url_when/). Paste a lifeattiktok.com URL, and it tells you roughly when the job was posted.
 

@@ -1,5 +1,5 @@
 <figure class="fig">
-  <svg viewBox="0 0 520 200" role="img" aria-label="With NFC you tap the phone at the door handle at very short range. With UWB, BLE checks the key and UWB measures the distance while the phone stays in your pocket">
+  <svg viewBox="0 0 520 200" role="img" aria-label="With NFC you have to tap the phone near the door handle. With UWB, BLE checks the key and UWB measures the distance while the phone stays in your pocket">
     <path class="ln-m dash" d="M260 6V194"/>
 
     <text class="t-b" x="0" y="20">NFC</text>
@@ -9,8 +9,7 @@
     <text class="t-m" x="183" y="124" text-anchor="middle">handle</text>
     <rect class="box" x="110" y="74" width="30" height="52" rx="5"/>
     <text class="t-m" x="102" y="104" text-anchor="end">iPhone</text>
-    <text class="t-m" x="0" y="170">tap the phone at the handle</text>
-    <text class="t-m" x="0" y="188">a few cm, and you act</text>
+    <text class="t-m" x="0" y="188">have to tap the phone near the handle</text>
 
     <text class="t-b" x="284" y="20">UWB</text>
     <rect class="box" x="284" y="80" width="96" height="44" rx="8"/>

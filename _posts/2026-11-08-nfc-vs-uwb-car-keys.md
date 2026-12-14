@@ -28,7 +28,7 @@ Today, let's look at NFC and UWB.
 
 Today, most automakers choose UWB, including the 2026 Toyota RAV4 and Rivian.
 
-NFC is easy to build and easy to use. UWB uses two radios. First, the phone and the car check the key over Bluetooth Low Energy (BLE). Then they start a secure ranging session over UWB. With UWB, the car can measure the distance to the phone accurately and securely, so it knows where the key is.
+NFC is easier to build and use, while UWB uses two radios. First, the phone and the car check the key over Bluetooth Low Energy (BLE). Then they start a secure ranging session over UWB, so the car can measure the distance to the phone accurately and securely and know where the key is.
 
 This came out of relay attacks, which use a signal extender to unlock cars from a distance ([example](https://www.youtube.com/watch?v=5mdU4ksOc2w&t=84s)).
 

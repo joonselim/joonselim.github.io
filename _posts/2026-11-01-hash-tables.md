@@ -7,7 +7,9 @@ redirect_from:
   - /posts/algorithms-01-hash-tables/
 ---
 
-I recently had a coding interview. The problem was to implement a hash table with just two methods, `put` and `get`. I struggled.
+I recently had a coding interview. The problem was to implement a hash table with just two methods, `put` and `get`.
+
+I knew the concept, but honestly, I had never once thought about actually implementing one. I was expecting something like a LeetCode medium. Honestly, I was like, what is this.
 
 I can't share the exact problem, but one question was this: "With your approach, memory will blow up at some point. How would you fix it?"
 
@@ -86,3 +88,5 @@ get(key):
             return pair.value
     return nothing
 ```
+
+Honestly, even going through it again, I don't think I could write this on my own. I got a lot of help from Claude here. It's all easy stuff, but declaring the functions myself without AI still doesn't quite click.
