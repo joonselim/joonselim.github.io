@@ -37,6 +37,12 @@ val mask = BooleanArray(n) { minCh[it] > t && sat[it] < 0.3f }
 
 The paper blob under Claude's hint gives a convex hull, and the smallest rectangle around the hull gives the four corners.
 
+What was new to me in Kotlin: `Pt?` can be null and `Pt` can't, and `?:` gives a fallback. So like JavaScript, a lot fits in one line. This line tries the pixels first and falls back to Claude's hint:
+
+```kotlin
+val corners = runCatching { PaperFinder.find(photo, hint, single) }.getOrNull() ?: hint
+```
+
 Then the scan. Each pixel of the flat output is mapped back to the photo with a homography. Shadows go away by dividing by the paper's own lighting: a max filter erases the text, and a blur smooths what is left.
 
 ```kotlin
@@ -80,9 +86,3 @@ There are five of us in the family, and we're all supporting my mom. Each of us 
 My mom also has trouble using her right hand. Since all she has to do is take a photo, she can do it on her own (of course, we try to help 100%), and that's a small relief.
 
 I hope she gets better soon.
-
-What was new to me in Kotlin: `Pt?` can be null and `Pt` can't, and `?:` gives a fallback. So like JavaScript, a lot fits in one line. This line tries the pixels first and falls back to Claude's hint:
-
-```kotlin
-val corners = runCatching { PaperFinder.find(photo, hint, single) }.getOrNull() ?: hint
-```

@@ -4,7 +4,7 @@ category: project
 description: "My first try at publishing an iOS app: a photo-first calorie and macro tracker, with no account."
 ---
 
-I wanted to try publishing an iOS app on the App Store, so I made [Calorie Bear](https://apps.apple.com/app/id6763927503). Food logging usually fails on typing and sign-ups, so it's an app where you take a photo of a meal and it suggests the foods with their calories, protein, carbs and fat. No account, no login.
+I wanted to try publishing an iOS app on the App Store, so I made [Calorie Bear](https://apps.apple.com/app/id6763927503). Typing in every meal and creating an account make food logging a chore, so it's an app where you take a photo of a meal and it suggests the foods with their calories, protein, carbs and fat. No account, no login.
 
 <figure class="post-figure" style="max-width: 320px; margin-left: auto; margin-right: auto;">
   <img src="{{ '/assets/posts/calorie-bear/home.jpg' | relative_url }}" alt="Calorie Bear home screen: a bear eating, 383 of 2,190 kcal, protein, carbs and fat, and oatmeal logged for breakfast">
