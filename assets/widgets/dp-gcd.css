@@ -1,0 +1,24 @@
+/* LeetCode 3336: state-tree figure + (g1, g2) grid stepper. Builds on dp.css. */
+
+/* looping state tree */
+.gt svg { display: block; width: 100%; height: auto; max-width: 600px; margin: 0 auto; }
+.gt-edges line { stroke: var(--muted); stroke-width: 1; }
+.gt-edges text { fill: var(--muted); font: 12px -apple-system, BlinkMacSystemFont, system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; }
+.gt-nodes rect { fill: var(--bg); stroke: var(--text); stroke-width: 1; }
+.gt-nodes text { fill: var(--text); font: 600 13px ui-monospace, "SF Mono", Menlo, monospace; text-anchor: middle; dominant-baseline: central; }
+.gt-nodes .acc rect { fill: color-mix(in srgb, var(--accent) 12%, var(--bg)); stroke: var(--accent); stroke-width: 1.5; }
+.gt .gt-dict { justify-content: center; margin-top: 12px; }
+.gt figcaption { text-align: center; }
+.gt.anim .gt-nodes > g, .gt.anim .gt-edges > g, .gt.anim .gt-dict .dp-col { opacity: .12; transition: opacity .3s; }
+.gt.anim .on { opacity: 1 !important; }
+
+/* stepper grid */
+.gs-wrap { overflow-x: auto; }
+.gs-grid { display: grid; gap: 4px; width: max-content; }
+.gs-grid .gs-h { font: 12px var(--dp-mono); color: var(--muted); text-align: center; align-self: end; }
+.gs-grid .gs-k { font: 12px var(--dp-mono); color: var(--muted); align-self: center; text-align: right; padding-right: 4px; }
+.gs-grid .gs-c { font: 700 15px var(--dp-mono); text-align: center; padding: 5px 4px; border: 1px solid var(--rule); border-radius: 4px; background: var(--bg); min-width: 40px; transition: background .2s, border-color .2s; }
+.gs-c.empty { color: var(--rule); }
+.gs-c.wr { background: color-mix(in srgb, var(--accent) 12%, var(--bg)); border-color: var(--accent); }
+.gs-c.best { border: 1.5px solid var(--accent); }
+.gs-c.mute { color: var(--muted); }

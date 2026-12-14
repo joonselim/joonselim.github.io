@@ -1,0 +1,43 @@
+<link rel="stylesheet" href="{{ '/assets/widgets/dp.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/widgets/dp-gcd.css' | relative_url }}">
+<figure class="dp gt" data-gcd-tree>
+  <svg viewBox="0 0 640 210" role="img" aria-label="State tree for nums = [2,2]. Each number is skipped, added to seq1, or added to seq2. The 9 leaves merge into (0,0): 1, (2,0): 3, (0,2): 3, (2,2): 2.">
+    <g class="gt-edges">
+      <g><line x1="320" y1="42" x2="107" y2="98"/><text x="186" y="70">skip</text></g>
+      <g><line x1="320" y1="42" x2="320" y2="98"/><text x="342" y="70">seq1</text></g>
+      <g><line x1="320" y1="42" x2="533" y2="98"/><text x="454" y="70">seq2</text></g>
+      <g><line x1="107" y1="122" x2="37" y2="178"/></g>
+      <g><line x1="107" y1="122" x2="107" y2="178"/></g>
+      <g><line x1="107" y1="122" x2="177" y2="178"/></g>
+      <g><line x1="320" y1="122" x2="250" y2="178"/></g>
+      <g><line x1="320" y1="122" x2="320" y2="178"/></g>
+      <g><line x1="320" y1="122" x2="390" y2="178"/></g>
+      <g><line x1="533" y1="122" x2="463" y2="178"/></g>
+      <g><line x1="533" y1="122" x2="533" y2="178"/></g>
+      <g><line x1="533" y1="122" x2="603" y2="178"/></g>
+    </g>
+    <g class="gt-nodes">
+      <g class=""><rect x="295" y="18" width="50" height="24" rx="4"/><text x="320" y="30">(0,0)</text></g>
+      <g class=""><rect x="82" y="98" width="50" height="24" rx="4"/><text x="107" y="110">(0,0)</text></g>
+      <g class=""><rect x="295" y="98" width="50" height="24" rx="4"/><text x="320" y="110">(2,0)</text></g>
+      <g class=""><rect x="508" y="98" width="50" height="24" rx="4"/><text x="533" y="110">(0,2)</text></g>
+      <g class=""><rect x="12" y="178" width="50" height="24" rx="4"/><text x="37" y="190">(0,0)</text></g>
+      <g class=""><rect x="82" y="178" width="50" height="24" rx="4"/><text x="107" y="190">(2,0)</text></g>
+      <g class=""><rect x="152" y="178" width="50" height="24" rx="4"/><text x="177" y="190">(0,2)</text></g>
+      <g class=""><rect x="225" y="178" width="50" height="24" rx="4"/><text x="250" y="190">(2,0)</text></g>
+      <g class=""><rect x="295" y="178" width="50" height="24" rx="4"/><text x="320" y="190">(2,0)</text></g>
+      <g class="acc"><rect x="365" y="178" width="50" height="24" rx="4"/><text x="390" y="190">(2,2)</text></g>
+      <g class=""><rect x="438" y="178" width="50" height="24" rx="4"/><text x="463" y="190">(0,2)</text></g>
+      <g class="acc"><rect x="508" y="178" width="50" height="24" rx="4"/><text x="533" y="190">(2,2)</text></g>
+      <g class=""><rect x="578" y="178" width="50" height="24" rx="4"/><text x="603" y="190">(0,2)</text></g>
+    </g>
+  </svg>
+  <div class="dp-row gt-dict">
+    <div class="dp-col"><span>(0,0)</span><b>1</b></div>
+    <div class="dp-col"><span>(2,0)</span><b>3</b></div>
+    <div class="dp-col"><span>(0,2)</span><b>3</b></div>
+    <div class="dp-col best"><span>(2,2)</span><b>2</b></div>
+  </div>
+  <figcaption>Leaves with the same state merge into one count. (2,2) is the answer: 2.</figcaption>
+</figure>
+<script src="{{ '/assets/widgets/dp-gcd.js' | relative_url }}" defer></script>
