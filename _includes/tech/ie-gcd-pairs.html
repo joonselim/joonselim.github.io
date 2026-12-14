@@ -1,0 +1,12 @@
+<link rel="stylesheet" href="{{ '/assets/widgets/dp.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/widgets/ie.css' | relative_url }}">
+<figure class="dp gp" data-ie-pairs aria-label="nums = [4,4,2,1], g = 2. Three numbers are divisible by 2, so there are 3 pairs. The pair 4, 4 has GCD 4 and was already counted at g = 4, so gcds[2] = 3 - 1 = 2.">
+  <div class="gp-nums"><span class="dp-num" data-m>4</span><span class="dp-num" data-m>4</span><span class="dp-num" data-m>2</span><span class="dp-num gp-out">1</span></div>
+  <div class="gp-pairs">
+    <div class="gp-pair gp-big"><span>4, 4</span><span>gcd 4</span><span class="gp-note">counted at g = 4</span></div>
+    <div class="gp-pair"><span>4, 2</span><span>gcd 2</span></div>
+    <div class="gp-pair"><span>4, 2</span><span>gcd 2</span></div>
+  </div>
+  <p class="gp-sum">gcds[2] = comb(3, 2) − 1 = <b>2</b></p>
+</figure>
+<script src="{{ '/assets/widgets/ie.js' | relative_url }}" defer></script>

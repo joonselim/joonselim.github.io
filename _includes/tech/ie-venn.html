@@ -1,0 +1,12 @@
+<link rel="stylesheet" href="{{ '/assets/widgets/dp.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/widgets/ie.css' | relative_url }}">
+<figure class="dp iv" data-ie-venn aria-label="Numbers 1 to 12. 6 are divisible by 2, 4 are divisible by 3, and 6 and 12 are in both, so they were counted twice. 6 + 4 - 2 = 8.">
+  <div class="iv-nums"><span class="dp-num">1</span><span class="dp-num m2">2</span><span class="dp-num m3">3</span><span class="dp-num m2">4</span><span class="dp-num">5</span><span class="dp-num m2 m3">6</span><span class="dp-num">7</span><span class="dp-num m2">8</span><span class="dp-num m3">9</span><span class="dp-num m2">10</span><span class="dp-num">11</span><span class="dp-num m2 m3">12</span></div>
+  <div class="iv-sum">
+    <span class="iv-t" data-k="2">divisible by 2</span><b class="iv-t" data-k="2">6</b>
+    <span class="iv-t" data-k="3">divisible by 3</span><b class="iv-t" data-k="3">+ 4</b>
+    <span class="iv-t" data-k="b">counted twice (6, 12)</span><b class="iv-t" data-k="b">− 2</b>
+    <span class="iv-t iv-total" data-k="t">divisible by 2 or 3</span><b class="iv-t iv-total" data-k="t">= 8</b>
+  </div>
+</figure>
+<script src="{{ '/assets/widgets/ie.js' | relative_url }}" defer></script>

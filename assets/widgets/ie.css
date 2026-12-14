@@ -1,0 +1,41 @@
+/* LeetCode 3312 post: inclusion-exclusion loop, pair-count loop, stepper. Builds on dp.css. */
+.dp .dp-num { transition: background .3s, border-color .3s, color .3s, opacity .3s; }
+
+/* 1..12 divisible by 2 or 3 */
+.iv-nums { display: flex; flex-wrap: wrap; gap: 5px; }
+.iv-nums .dp-num { min-width: 34px; }
+.iv.st2 .m2 { border: 1.5px solid var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--bg)); }
+.iv.st3 .m3 { border: 1.5px dashed var(--accent); }
+.iv.st3 .m2.m3 { background: var(--text); color: var(--bg); border: 1.5px solid var(--text); }
+.iv-sum { display: grid; grid-template-columns: max-content 3.5em; column-gap: 16px; row-gap: 2px; margin-top: 14px; font-size: 14px; }
+.iv-sum b { font: 600 14px var(--dp-mono); text-align: right; }
+.iv-sum .iv-total { border-top: 1px solid var(--rule); padding-top: 4px; margin-top: 2px; }
+.iv-t { opacity: 0; transition: opacity .3s; }
+.iv.st2 [data-k="2"], .iv.st3 [data-k="3"], .iv.stb [data-k="b"], .iv.stt [data-k="t"] { opacity: 1; }
+
+/* g = 2 pair count */
+.gp .gp-nums { display: flex; gap: 6px; margin-bottom: 14px; }
+.gp .gp-pairs { display: grid; gap: 6px; max-width: 360px; }
+.gp-pair { display: grid; grid-template-columns: 3.5em 4em 1fr; gap: 10px; align-items: baseline; font: 14px var(--dp-mono); padding: 4px 10px; border: 1px solid var(--rule); border-radius: 4px; transition: opacity .3s, color .3s; }
+.gp-note { font: 12.5px -apple-system, BlinkMacSystemFont, system-ui, sans-serif; color: var(--muted); transition: opacity .3s; }
+.gp-sum { margin: 14px 0 0; font: 14px var(--dp-mono); transition: opacity .3s; }
+.gp.anim .gp-pair, .gp.anim .gp-sum, .gp.anim .gp-note { opacity: 0; }
+.gp .on { opacity: 1 !important; }
+.gp .dp-num.hit { border: 1.5px solid var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--bg)); }
+.gp .dp-num.dim { opacity: .35; }
+.gp .gp-big.cut { color: var(--muted); border-style: dashed; }
+.gp .gp-big.cut span:not(.gp-note) { text-decoration: line-through; }
+
+/* stepper table */
+.is-wrap { overflow-x: auto; }
+.is-grid { display: grid; gap: 4px; width: max-content; }
+.is-grid .is-h { font: 12px var(--dp-mono); color: var(--muted); text-align: center; }
+.is-grid .is-k { font: 12px var(--dp-mono); color: var(--muted); align-self: center; padding-right: 6px; }
+.is-grid .is-c { font: 700 15px var(--dp-mono); text-align: center; padding: 5px 4px; border: 1px solid var(--rule); border-radius: 4px; background: var(--bg); min-width: 40px; transition: background .2s, border-color .2s; }
+.is-c.zero { color: var(--muted); font-weight: 400; }
+.is-c.rd { border: 1.5px solid var(--text); }
+.is-c.wr { background: color-mix(in srgb, var(--accent) 12%, var(--bg)); border-color: var(--accent); }
+.is-pairs { min-height: 3.2em; }
+.is-pairs .dp-col { min-width: 34px; }
+.is-pairs .dp-col.q { background: color-mix(in srgb, var(--accent) 12%, var(--bg)); border-color: var(--accent); }
+.is-ans { font: 14px var(--dp-mono); margin: 8px 0 0; }
