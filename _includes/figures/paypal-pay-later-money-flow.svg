@@ -1,0 +1,23 @@
+<figure class="fig">
+<svg viewBox="0 0 500 190" role="img" aria-label="On a $400 purchase, the shopper pays PayPal $100 four times, PayPal pays the store $400 minus the card fee, and PayPal likely pays Apple about 0.15%, or 60 cents">
+  <rect class="box-a" x="205" y="10" width="90" height="44"/>
+  <text x="250" y="37" text-anchor="middle">Apple</text>
+  <line class="ln-a dash" x1="250" y1="120" x2="250" y2="62"/>
+  <path class="head-a" d="M246,62 L250,54 L254,62 Z"/>
+  <text class="t-m t-a" x="260" y="92">~0.15% = 60¢ (likely)</text>
+  <rect class="box" x="10" y="120" width="90" height="44"/>
+  <text x="55" y="147" text-anchor="middle">Shopper</text>
+  <line class="ln" x1="100" y1="142" x2="197" y2="142"/>
+  <path class="head" d="M197,138 L205,142 L197,146 Z"/>
+  <text class="t-m" x="152" y="134" text-anchor="middle">$100 × 4</text>
+  <rect class="box" x="205" y="120" width="90" height="44"/>
+  <text x="250" y="147" text-anchor="middle">PayPal</text>
+  <text class="t-m" x="250" y="182" text-anchor="middle">lender</text>
+  <line class="ln" x1="295" y1="142" x2="392" y2="142"/>
+  <path class="head" d="M392,138 L400,142 L392,146 Z"/>
+  <text class="t-m" x="347" y="134" text-anchor="middle">$400 − card fee</text>
+  <rect class="box" x="400" y="120" width="90" height="44"/>
+  <text x="445" y="147" text-anchor="middle">Store</text>
+</svg>
+<figcaption>A $400 purchase. The shopper and the store pay Apple nothing.</figcaption>
+</figure>
