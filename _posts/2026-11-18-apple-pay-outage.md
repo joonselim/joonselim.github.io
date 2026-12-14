@@ -1,6 +1,6 @@
 ---
 title: "My guess on the Apple Pay outage"
-date: 2026-11-18 09:00:00 +0900
+date: 2026-11-18 09:00:00
 category: industry
 description: Apple Pay online checkout failed in the Apple outage while tap to pay worked. My guess is that merchant validation broke.
 ---

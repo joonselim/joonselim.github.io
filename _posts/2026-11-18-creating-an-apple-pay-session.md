@@ -1,6 +1,6 @@
 ---
 title: "Creating an Apple Pay session"
-date: 2026-11-18 13:00:00 +0900
+date: 2026-11-18 13:00:00
 category: wallet-pay
 description: How a shop builds Apple Pay on the web, from the button to the token, following Apple's docs.
 ---

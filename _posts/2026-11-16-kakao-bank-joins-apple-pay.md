@@ -1,6 +1,6 @@
 ---
 title: "In Korea, Kakao Bank joins Apple Pay"
-date: 2026-11-16 09:00:00 +0900
+date: 2026-11-16 09:00:00
 category: industry
 description: Kakao Bank brings Apple Pay to its debit cards, and who pays the fee for an Apple Pay payment in Korea.
 ---

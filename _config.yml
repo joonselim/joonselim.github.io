@@ -3,6 +3,7 @@ description: Notes on Fintech/Payments.
 url: https://joonselim.github.io
 baseurl: ""
 lang: en
+timezone: America/New_York
 permalink: /posts/:title/
 markdown: kramdown
 kramdown:

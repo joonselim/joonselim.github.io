@@ -1,6 +1,6 @@
 ---
 title: "Linked lists"
-date: 2026-11-15 09:00:00 +0900
+date: 2026-11-15 09:00:00
 category: cs-basics
 description: Singly and doubly linked lists, and where they show up. With an interactive demo.
 ---

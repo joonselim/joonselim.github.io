@@ -1,6 +1,6 @@
 ---
 title: "DP: Maximize Consecutive Elements"
-date: 2026-11-20 12:00:00 +0900
+date: 2026-11-20 12:00:00
 category: cs-basics
 description: What dynamic programming is, and a short DP solution to LeetCode 3041, stepped through visually.
 ---

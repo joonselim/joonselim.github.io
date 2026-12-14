@@ -1,6 +1,6 @@
 ---
 title: "Google Wallet on iPhone, without tap"
-date: 2026-11-19 09:00:00 +0900
+date: 2026-11-19 09:00:00
 category: industry
 description: Google Wallet came to iPhone in the US, but without tap to pay. What each wallet can do, and why tap is missing.
 ---
