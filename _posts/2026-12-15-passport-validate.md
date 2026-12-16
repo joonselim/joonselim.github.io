@@ -23,9 +23,9 @@ It's a two-step process.
 | Data Group 2 (DG2) | Face photo + biometric data (ex. image type, size, pose) |
 | SOD (Document Security Object) | The hash of every data group, signed by the country |
 
-First, the app scans the MRZ (Machine Readable Zone) with the camera. It's the two lines at the bottom of the photo page that contain the DG1 info, and they look like `L898902C36UTO7408122F1204159<<<<<<<<<<<<<<06`. They have the passport number, the date of birth and the expiry date, and these three are the key that opens the chip.
+First, the app scans the MRZ (Machine Readable Zone) with the camera. It's the two lines at the bottom of the photo page that contain the DG1 info, and they look like `L898902C36UTO7408122F1204159<<<<<<<<<<<<<<06`.
 
-With that key, the phone reads the chip over NFC. This is the real data, and it gives DG2 and the SOD.
+With the MRZ as the key, the phone opens the chip and reads it over NFC. This is the real data, and it gives DG2 and the SOD.
 
 But reading the chip proves nothing. Data can be copied or changed. To know the chip is genuine, the server checks three things (Passive Authentication, ICAO 9303):
 
