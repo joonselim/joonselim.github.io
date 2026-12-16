@@ -6,6 +6,13 @@ description: Reading my passport's chip over NFC, proving it is genuine, and tur
 
 Wallet can hold an ID now, so I wanted to see how a phone can trust one. I tried it with my own passport.
 
+<figure class="post-figure" style="max-width: 320px; margin-left: auto; margin-right: auto;">
+  <video autoplay muted loop playsinline poster="{{ '/assets/posts/passport-validate/demo-poster.jpg' | relative_url }}" style="width: 100%; display: block;">
+    <source src="{{ '/assets/posts/passport-validate/demo.webm' | relative_url }}" type="video/webm">
+    <source src="{{ '/assets/posts/passport-validate/demo.mp4' | relative_url }}" type="video/mp4">
+  </video>
+</figure>
+
 A passport has a chip, and a phone can read it with NFC. First the app scans the MRZ, the two lines at the bottom of the photo page, because they are the key that opens the chip. Then it reads the data groups: DG1 is the text on the page, DG2 is the photo, and the SOD holds the hashes of all of them, signed by the country.
 
 But reading the chip proves nothing. Data can be copied or changed. To know the chip is genuine, the server checks three things (Passive Authentication, ICAO 9303):
