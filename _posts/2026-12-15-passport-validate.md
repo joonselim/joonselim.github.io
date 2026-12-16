@@ -20,7 +20,7 @@ It's a two-step process.
 | Item | Contents |
 | --- | --- |
 | Data Group 1 (DG1) | The MRZ info: name, passport number, nationality, date of birth, sex, expiry date |
-| Data Group 2 (DG2) | The face photo |
+| Data Group 2 (DG2) | The face as biometric data (ISO/IEC 19794-5): the photo, plus info about it like image type, size and pose |
 | SOD (Document Security Object) | The hash of every data group, signed by the country |
 
 First, the app scans the MRZ (Machine Readable Zone) with the camera. It's the two lines at the bottom of the photo page that contain the DG1 info, and they look like `L898902C36UTO7408122F1204159<<<<<<<<<<<<<<06`. They have the passport number, the date of birth and the expiry date, and these three are the key that opens the chip.
