@@ -17,7 +17,7 @@ I have a North Carolina driver's license, so I can't really try the ID in Apple 
 
 It's a two-step process.
 
-First, the app scans the MRZ (Machine Readable Zone) with the camera. It's the two lines at the bottom of the photo page, and it has the passport number, the date of birth and the expiry date. These three are the key that opens the chip.
+First, the app scans the MRZ (Machine Readable Zone) with the camera. It's the two lines at the bottom of the photo page that look like `L898902C36UTO7408122F1204159<<<<<<<<<<<<<<06`, and they have the passport number, the date of birth and the expiry date. These three are the key that opens the chip.
 
 With that key, the phone reads the chip over NFC. This is the real data: DG1 (Data Group 1) is the same text as the MRZ, DG2 is the photo, and the SOD (Document Security Object) holds the hash of every data group, signed by the country.
 
