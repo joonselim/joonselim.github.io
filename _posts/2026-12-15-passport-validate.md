@@ -15,7 +15,11 @@ I have a North Carolina driver's license, so I can't really try the ID in Apple 
   </video>
 </figure>
 
-A passport has a chip, and a phone can read it with NFC. First the app scans the MRZ, the two lines at the bottom of the photo page, because they are the key that opens the chip. Then it reads the data groups: DG1 is the text on the page, DG2 is the photo, and the SOD holds the hashes of all of them, signed by the country.
+It's a two-step process.
+
+First, the app scans the MRZ (Machine Readable Zone) with the camera. It's the two lines at the bottom of the photo page, and it has the passport number, the date of birth and the expiry date. These three are the key that opens the chip.
+
+With that key, the phone reads the chip over NFC. This is the real data: DG1 (Data Group 1) is the same text as the MRZ, DG2 is the photo, and the SOD (Document Security Object) holds the hash of every data group, signed by the country.
 
 But reading the chip proves nothing. Data can be copied or changed. To know the chip is genuine, the server checks three things (Passive Authentication, ICAO 9303):
 
@@ -42,7 +46,9 @@ if (integrity.status() == Integrity.MISMATCH || signature.status() == Signature.
 }
 ```
 
-On PASS, the server gives the phone a digital ID in the same shape as a mobile driver's license (ISO 18013-5). The key stays in the Secure Enclave behind Face ID, and a verifier can ask for just one thing, like "over 21", without seeing the rest.
+On PASS, the server doesn't store anything. It turns the data into an mdoc, the CBOR format used for mobile driver's licenses (ISO/IEC 18013-5). Each field is hashed with a random salt, and the server signs the list of hashes together with the iPhone's public key. So the ID on the phone is signed like the chip was, only the signer is my server instead of the country.
+
+The key stays in the Secure Enclave behind Face ID, and a verifier can ask for just one thing, like "over 21", without seeing the rest.
 
 Stack: Swift (SwiftUI, CoreNFC, Vision) for the iOS app, and Java 21 with Spring Boot, JMRTD and Bouncy Castle for the server.
 
