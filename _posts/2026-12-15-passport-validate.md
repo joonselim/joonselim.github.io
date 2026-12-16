@@ -6,9 +6,7 @@ description: Reading my passport's chip over NFC, proving it is genuine, and tur
 
 In October, I interviewed for a security engineering role. I built this to study for it, so I'm sharing it here.
 
-Stack: Swift (SwiftUI, CoreNFC, Vision) for the iOS app, and Java 21 with Spring Boot, JMRTD and Bouncy Castle for the server.
-
-Standards: ICAO 9303 for the passport chip, and ISO/IEC 18013-5 for the digital ID.
+I have a North Carolina driver's license, so I can't really try the ID in Apple Wallet. So I tried it with my own passport instead.
 
 <figure class="post-figure" style="max-width: 320px; margin-left: auto; margin-right: auto;">
   <video autoplay muted loop playsinline poster="{{ '/assets/posts/passport-validate/demo-poster.jpg' | relative_url }}" style="width: 100%; display: block;">
@@ -45,6 +43,10 @@ if (integrity.status() == Integrity.MISMATCH || signature.status() == Signature.
 ```
 
 On PASS, the server gives the phone a digital ID in the same shape as a mobile driver's license (ISO 18013-5). The key stays in the Secure Enclave behind Face ID, and a verifier can ask for just one thing, like "over 21", without seeing the rest.
+
+Stack: Swift (SwiftUI, CoreNFC, Vision) for the iOS app, and Java 21 with Spring Boot, JMRTD and Bouncy Castle for the server.
+
+Standards: ICAO 9303 for the passport chip, and ISO/IEC 18013-5 for the digital ID.
 
 Server: <https://github.com/joonselim/passport_validate>  
 iOS app: <https://github.com/joonselim/passport_read>
