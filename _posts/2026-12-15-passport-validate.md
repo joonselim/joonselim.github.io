@@ -4,7 +4,11 @@ category: project
 description: Reading my passport's chip over NFC, proving it is genuine, and turning it into a digital ID on my phone.
 ---
 
-Wallet can hold an ID now, so I wanted to see how a phone can trust one. I tried it with my own passport.
+In October, I interviewed for a security engineering role. I built this to study for it, so I'm sharing it here.
+
+Stack: Swift (SwiftUI, CoreNFC, Vision) for the iOS app, and Java 21 with Spring Boot, JMRTD and Bouncy Castle for the server.
+
+Standards: ICAO 9303 for the passport chip, and ISO/IEC 18013-5 for the digital ID.
 
 <figure class="post-figure" style="max-width: 320px; margin-left: auto; margin-right: auto;">
   <video autoplay muted loop playsinline poster="{{ '/assets/posts/passport-validate/demo-poster.jpg' | relative_url }}" style="width: 100%; display: block;">
@@ -17,7 +21,7 @@ A passport has a chip, and a phone can read it with NFC. First the app scans the
 
 But reading the chip proves nothing. Data can be copied or changed. To know the chip is genuine, the server checks three things (Passive Authentication, ICAO 9303):
 
-| Check | What it does |
+| Check | Function |
 | --- | --- |
 | Data integrity | Hash each data group and compare it with the hash in the SOD |
 | Signature | Verify the SOD's signature with the document signer's certificate |
