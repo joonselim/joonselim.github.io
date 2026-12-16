@@ -15,7 +15,7 @@ I have a North Carolina driver's license, so I can't really try the ID in Apple 
   </video>
 </figure>
 
-It's a two-step process.
+It's a two-step process: 1. read the MRZ, 2. read the chip.
 
 | Item | Contents |
 | --- | --- |
