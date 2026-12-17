@@ -1,0 +1,56 @@
+<figure class="fig">
+<svg viewBox="0 0 520 412" role="img" aria-label="Left, X Money: the user uses the X app. X Payments LLC, the program manager, runs sign-up, the ledger, support, suspensions and money transmitter licenses. Balances go down to Cross River Bank, the issuer, which holds the money, issues the account and card, and is FDIC insured. Right, Chase: the user uses the Chase app, and one bank, JPMorgan Chase Bank, does sign-up, the ledger, support, holds the money, issues the card and is FDIC insured. Both Visa cards go into Apple Wallet.">
+  <rect class="box" x="60" y="2" width="120" height="36" rx="6"/>
+  <text class="t-b" x="120" y="25" text-anchor="middle">User</text>
+  <line class="ln" x1="120" y1="38" x2="120" y2="62"/>
+  <path class="head" d="M116,62 L120,70 L124,62 Z"/>
+  <text class="t-m" x="130" y="56">X app</text>
+
+  <rect class="box" x="10" y="70" width="220" height="120" rx="6"/>
+  <text class="t-b" x="120" y="94" text-anchor="middle">X Payments LLC</text>
+  <text class="t-m" x="120" y="113" text-anchor="middle">Program manager</text>
+  <text x="120" y="140" text-anchor="middle">Sign-up / Ledger</text>
+  <text x="120" y="160" text-anchor="middle">Support / Suspensions</text>
+  <text x="120" y="180" text-anchor="middle">Money transmitter licenses</text>
+
+  <line class="ln-a" x1="120" y1="190" x2="120" y2="214"/>
+  <path class="head-a" d="M116,214 L120,222 L124,214 Z"/>
+  <text class="t-m" x="130" y="208">balances</text>
+
+  <rect class="box-a" x="10" y="222" width="220" height="120" rx="6"/>
+  <text class="t-b" x="120" y="246" text-anchor="middle">Cross River Bank</text>
+  <text class="t-m" x="120" y="265" text-anchor="middle">Issuer</text>
+  <text x="120" y="292" text-anchor="middle">Holds the money</text>
+  <text x="120" y="312" text-anchor="middle">Issues the account and card</text>
+  <text x="120" y="332" text-anchor="middle">FDIC insured</text>
+
+  <line class="ln" x1="120" y1="342" x2="120" y2="366"/>
+  <path class="head" d="M116,366 L120,374 L124,366 Z"/>
+  <text class="t-m" x="130" y="360">issues</text>
+  <rect class="box" x="20" y="374" width="200" height="36" rx="6"/>
+  <text x="120" y="397" text-anchor="middle">Visa card in Apple Wallet</text>
+
+  <line class="ln-m dash" x1="260" y1="6" x2="260" y2="406"/>
+
+  <rect class="box" x="340" y="2" width="120" height="36" rx="6"/>
+  <text class="t-b" x="400" y="25" text-anchor="middle">User</text>
+  <line class="ln" x1="400" y1="38" x2="400" y2="62"/>
+  <path class="head" d="M396,62 L400,70 L404,62 Z"/>
+  <text class="t-m" x="410" y="56">Chase app</text>
+
+  <rect class="box-a" x="290" y="70" width="220" height="272" rx="6"/>
+  <text class="t-b" x="400" y="141" text-anchor="middle">JPMorgan Chase Bank</text>
+  <text class="t-m" x="400" y="160" text-anchor="middle">Bank</text>
+  <text x="400" y="191" text-anchor="middle">Sign-up / Ledger</text>
+  <text x="400" y="211" text-anchor="middle">Support</text>
+  <text x="400" y="231" text-anchor="middle">Holds the money</text>
+  <text x="400" y="251" text-anchor="middle">Issues the card</text>
+  <text x="400" y="271" text-anchor="middle">FDIC insured</text>
+
+  <line class="ln" x1="400" y1="342" x2="400" y2="366"/>
+  <path class="head" d="M396,366 L400,374 L404,366 Z"/>
+  <text class="t-m" x="410" y="360">issues</text>
+  <rect class="box" x="300" y="374" width="200" height="36" rx="6"/>
+  <text x="400" y="397" text-anchor="middle">Visa card in Apple Wallet</text>
+</svg>
+</figure>
