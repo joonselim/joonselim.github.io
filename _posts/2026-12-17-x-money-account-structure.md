@@ -32,6 +32,8 @@ For everyday use, they work the same. But X Money is a prepaid account issued by
 
 {% include figures/x-money-structure.svg %}
 
+(btw, program manager is actually what the [CFPB](https://www.consumerfinance.gov/data-research/prepaid-accounts/search-agreements/detail/621701/) calls X Payments in this structure)
+
 X Payments runs the account side: sign-up, the ledger, support and suspensions. It holds its own money transmitter licenses too, like California's ([DFPI](https://dfpi.ca.gov/regulated_entity/x-payments-llc)).
 
 Cross River Bank holds the money and issues the account and the Visa card. X Payments itself isn't a bank.
