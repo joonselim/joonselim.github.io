@@ -1,0 +1,27 @@
+/* Apple Wallet ID map */
+.wim {
+  --wim-live: color-mix(in srgb, var(--accent) 70%, var(--bg));
+  --wim-soon: color-mix(in srgb, var(--accent) 18%, var(--bg));
+  --wim-none: var(--code-bg);
+  margin: 2rem 0; padding: 1rem 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+  position: relative; color: var(--text); font-size: 14px; line-height: 1.5;
+}
+.wim-note { font-size: 13.5px; color: var(--muted); margin: 0; }
+.wim svg { display: block; width: 100%; height: auto; }
+.wim path, .wim rect.st { stroke: var(--bg); stroke-width: 1; cursor: default; transition: opacity .15s; }
+.wim .live { fill: var(--wim-live); }
+.wim .soon { fill: var(--wim-soon); }
+.wim .none { fill: var(--wim-none); }
+.wim .on { stroke: var(--text); stroke-width: 1.5; }
+.wim svg text { font: 11px -apple-system, system-ui, sans-serif; fill: var(--muted); }
+.wim-tip {
+  position: absolute; pointer-events: none; padding: 4px 8px; border-radius: 4px;
+  background: var(--text); color: var(--bg); font-size: 12.5px; white-space: nowrap;
+  transform: translate(-50%, -130%); opacity: 0; transition: opacity .1s;
+}
+.wim-tip.show { opacity: 1; }
+.wim-tip b { font-weight: 600; }
+.wim-legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: var(--muted); margin-top: 8px; }
+.wim-legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+.wim-cap { margin: 6px 0 0; min-height: 1.5em; font-size: 13.5px; color: var(--text); }
+@media (prefers-reduced-motion: reduce) { .wim * { transition: none !important; } }
