@@ -31,7 +31,7 @@ The reader checks the fields against those hashes, and the signature up to the I
 
 When you tap the reader, the iPhone and the reader each make a one-time key over NFC and agree on a session key from them. So everything after that is encrypted. The data itself usually moves over Bluetooth (BLE).
 
-The iPhone has its own key too, stored in the Secure Enclave. Its public half is inside the MSO, so the state vouches for it. After Face ID, the Secure Enclave signs this session, and the reader checks that signature.
+The iPhone has its own key too, stored in the Secure Element. Its public half is inside the MSO, so the state vouches for it. After Face ID, the Secure Element signs this session, and the reader checks that signature.
 
 So the two signatures prove different things. The state's signature proves who issued the data. The phone's signature proves it holds the matching private key. That's why copied data won't pass on another phone.
 

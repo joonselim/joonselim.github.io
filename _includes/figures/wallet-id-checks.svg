@@ -1,5 +1,5 @@
 <figure class="fig">
-<svg viewBox="0 0 560 120" role="img" aria-label="The iPhone sends data over NFC or BLE to an ID reader, which checks that the hashes match the MSO, the MSO signature, the chain to the state's IACA, and a device signature from the Secure Enclave">
+<svg viewBox="0 0 560 120" role="img" aria-label="The iPhone sends data over NFC or BLE to an ID reader, which checks that the hashes match the MSO, the MSO signature, the chain to the state's IACA, and a device signature from the Secure Element">
   <rect class="box" x="10" y="18" width="120" height="84"/>
   <text x="70" y="50" text-anchor="middle">iPhone</text>
   <text class="t-m" x="70" y="70" text-anchor="middle">data · MSO</text>
