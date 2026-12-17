@@ -26,6 +26,10 @@ For a simple comparison, here it is next to a basic Chase account.
 
 For everyday use, they work the same. But X Money is a prepaid account issued by a bank, so it's closer to a PayPal or Venmo account: the money is at a bank, and the service provider keeps the ledger.
 
+About the interest, it's 4% or 6% APY. Say it's 6%, that's honestly really high. I don't know what magic they used.
+
+Interest is up to 6%, but safe places to put the money, like Treasury bills or the Fed, pay less than that. Claude says X is probably subsidizing the difference to bring users in. And... I think that makes sense.
+
 ---
 
 ## Roles
