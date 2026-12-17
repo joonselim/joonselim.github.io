@@ -67,6 +67,9 @@ a:hover { text-decoration: underline; text-underline-offset: .2em; }
 .post-list a:hover { color: var(--accent); text-decoration: none; }
 .post-list time, .post-header time { color: var(--muted); font-size: .875rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .post-list .empty { color: var(--muted); }
+.post-list .cat { flex: none; width: 6.5rem; text-align: right; color: var(--muted); font-size: .8rem; white-space: nowrap; }
+.post-list.filtered .cat { display: none; }
+@media (max-width: 480px) { .post-list .cat { display: none; } }
 
 .post-header { margin-bottom: 2.5rem; }
 .post-category { margin: 0 0 .75rem; display: flex; flex-wrap: wrap; gap: .4rem; }

@@ -137,7 +137,7 @@ Each query takes three steps: find the blocks, ask the tree, then check the two 
 From halfway on, it was AI all the way, and I still don't think I can do this by myself... but I should just keep practicing.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/posts/maximize-active-section-with-trade/accepted.webp' | relative_url }}" alt="LeetCode submission: Accepted, 49 of 49 test cases passed, runtime 322 ms, beats 13.43%">
+  <img src="{{ '/assets/posts/maximize-active-section-with-trade/runtime.png' | relative_url }}" alt="LeetCode runtime 2522 ms, beats 11.04%; memory 72.10 MB, beats 15.34%">
 </figure>
 
-P.S. My code beats 13% of other submissions.... it's really really slowww... but.. but.. it's something.
+P.S. My code beats 11% of other submissions.... it's really really slowww... but.. but.. it's something.
