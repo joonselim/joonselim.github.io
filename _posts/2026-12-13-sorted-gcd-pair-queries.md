@@ -7,7 +7,7 @@ description: Counting GCD pairs with inclusion-exclusion, then prefix sums and b
 
 This one mixes GCD, divisibility, combinations and inclusion-exclusion in one problem.
 
-## What inclusion-exclusion is
+## Inclusion-exclusion
 
 When you count things in two groups by adding each group, the things in both groups get counted twice. So subtract them once.
 

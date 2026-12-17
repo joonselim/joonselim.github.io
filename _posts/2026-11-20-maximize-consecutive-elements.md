@@ -7,7 +7,7 @@ description: What dynamic programming is, and a short DP solution to LeetCode 30
 
 I will cover DP later, but this [LeetCode problem](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) was very simple, so I just wanted to cover a little today.
 
-## What DP is
+## DP
 
 Dynamic programming (DP) solves a big problem by breaking it into smaller problems that **repeat**. Each small answer is computed once, stored, and reused.
 

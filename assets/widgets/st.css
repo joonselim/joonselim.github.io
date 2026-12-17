@@ -1,0 +1,42 @@
+/* LeetCode 3501 post: segment tree loop, trade loop, query stepper. Builds on dp.css. */
+.tint { background: color-mix(in srgb, var(--accent) 12%, var(--bg)); }
+
+/* segment tree */
+.st-tree svg { display: block; width: 100%; height: auto; max-width: 600px; margin: 0 auto; }
+.st-edges line { stroke: var(--muted); stroke-width: 1; }
+.st-nodes rect { fill: var(--bg); stroke: var(--text); stroke-width: 1; transition: fill .3s, stroke .3s; }
+.st-nodes text, .st-q text { fill: var(--text); font: 600 14px ui-monospace, "SF Mono", Menlo, monospace; text-anchor: middle; dominant-baseline: central; }
+.st-q .st-i { fill: var(--muted); font-size: 12px; font-weight: 400; }
+.st-q .st-i.in { fill: var(--accent); }
+.st-br { fill: none; stroke: var(--accent); stroke-width: 1.5; }
+.st-nodes .hit.lit rect { fill: color-mix(in srgb, var(--accent) 12%, var(--bg)); stroke: var(--accent); stroke-width: 1.5; }
+.st-tree.anim .st-nodes > g, .st-tree.anim .st-edges line { opacity: .12; transition: opacity .3s; }
+.st-tree.anim .st-q, .st-tree.anim .st-res { opacity: 0; transition: opacity .3s; }
+.st-tree .on { opacity: 1 !important; }
+
+/* trade */
+.tr-row { display: grid; grid-template-columns: repeat(9, 34px); gap: 4px; row-gap: 2px; }
+.tc { font: 700 15px var(--dp-mono); text-align: center; padding: 5px 0; border: 1px solid var(--rule); border-radius: 4px; background: var(--bg); transition: background .3s, border-color .3s, color .3s; }
+.tc.aug { border-style: dashed; color: var(--muted); }
+.st-trade.s1 .tc.z { border: 1.5px solid var(--accent); }
+.tc.won { background: color-mix(in srgb, var(--accent) 12%, var(--bg)); border-color: var(--accent); }
+.tc.off { color: var(--muted); border-style: dashed; }
+.tr-g { font: 12px var(--dp-mono); color: var(--accent); text-align: center; border-top: 1.5px solid var(--accent); margin-top: 4px; padding-top: 2px; opacity: 0; transition: opacity .3s; }
+.st-trade.s1 .tr-g { opacity: 1; }
+.tr-sum { margin: 12px 0 0; font: 14px var(--dp-mono); opacity: 0; transition: opacity .3s; }
+.st-trade.s4 .tr-sum { opacity: 1; }
+
+/* query stepper */
+.sq-wrap { overflow-x: auto; }
+.sq-grid { display: grid; gap: 3px; width: max-content; }
+.sq-k { font: 12px var(--dp-mono); color: var(--muted); align-self: center; padding-right: 6px; }
+.sq-t { font: 700 14px var(--dp-mono); text-align: center; padding: 4px 0; border: 1px solid var(--rule); border-radius: 4px; background: var(--bg); transition: background .2s, border-color .2s; }
+.sq-t.aug { border-style: dashed; color: var(--muted); }
+.sq-t.out { color: var(--muted); opacity: .5; }
+.sq-t.in { border-color: var(--accent); }
+.sq-b, .sq-g { font: 12.5px var(--dp-mono); text-align: center; padding: 3px 0; border: 1px solid var(--rule); border-radius: 4px; transition: background .2s, border-color .2s; }
+.sq-b.zero { background: var(--code-bg); }
+.sq-b.rd { border: 1.5px solid var(--text); }
+.sq-g { border-style: dashed; color: var(--muted); }
+.sq-g.wr { border: 1.5px solid var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--bg)); color: var(--text); }
+.sq-g.edge { border: 1.5px dashed var(--accent); color: var(--text); }
