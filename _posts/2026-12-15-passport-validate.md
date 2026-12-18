@@ -64,3 +64,5 @@ Stack: Swift (SwiftUI, CoreNFC, Vision) for the iOS app, and Spring Boot, JMRTD 
 
 Server: <https://github.com/joonselim/passport_validate>  
 iOS app: <https://github.com/joonselim/passport_read>
+
+I don't plan to put it on the App Store, though.
