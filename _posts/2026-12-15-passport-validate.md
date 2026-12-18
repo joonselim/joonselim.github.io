@@ -15,7 +15,7 @@ Apple Wallet can hold an ID now, but neither of mine works. My North Carolina dr
   </video>
 </figure>
 
-It's a two-step process: 1. read the MRZ, 2. read the chip.
+Reading a passport is a two-step process: 1. read the MRZ, 2. read the chip.
 
 | Item | Contents |
 | --- | --- |
