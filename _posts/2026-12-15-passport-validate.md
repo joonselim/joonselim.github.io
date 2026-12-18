@@ -58,7 +58,7 @@ After this, the server converts the data into an mdoc, which uses CBOR. (Honestl
 
 The key stays in the Secure Enclave behind Face ID, and a verifier can ask for just one thing, like "over 21", without seeing the rest.
 
-Stack: Swift (SwiftUI, CoreNFC, Vision) for the iOS app, and Java with Spring Boot, JMRTD and Bouncy Castle for the server.
+Stack: Swift (SwiftUI, CoreNFC, Vision) for the iOS app, and Spring Boot, JMRTD and Bouncy Castle for the server.
 
 Server: <https://github.com/joonselim/passport_validate>  
 iOS app: <https://github.com/joonselim/passport_read>
