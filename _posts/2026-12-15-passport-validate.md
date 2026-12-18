@@ -54,7 +54,7 @@ if (integrity.status() == Integrity.MISMATCH || signature.status() == Signature.
 }
 ```
 
-After this, the server converts the data into an mdoc, which uses CBOR. (Honestly, I don't know what CBOR is. It's like a binary JSON, and ISO/IEC 18013-5 uses it.) Each field is hashed with a random salt, and the server signs the list of hashes together with the iPhone's public key. So the ID on the phone is signed like the chip was, only the signer is my server instead of the country.
+After this, the server converts the data into an mdoc, which uses CBOR. (Honestly, I don't know what CBOR is, but it's like a binary JSON, and used by ISO 18013-5.) Each field is hashed with a random salt, and the server signs the list of hashes together with the iPhone's public key. So the ID on the phone is signed like the chip was, only the signer is my server instead of the country.
 
 The key stays in the Secure Enclave behind Face ID, and a verifier can ask for just one thing, like "over 21", without seeing the rest.
 
