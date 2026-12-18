@@ -39,9 +39,9 @@ But reading the chip proves nothing. Data can be copied or changed. To know the 
   <img src="{{ '/assets/posts/passport-validate/result.jpg' | relative_url }}" alt="Verification result: overall PASS, data integrity MATCH with SHA-256, SOD signature VALID, issuer trust TRUSTED with the chain built to CSCA Korea">
 </figure>
 
-The country's root certificate (here, CSCA-KOREA) comes from the [German BSI Master List](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/ElekAusweise/CSCA/GermanMasterList.html), a list of CSCA certificates from many countries that Germany collects and signs.
+Getting Korea's root certificate (CSCA-KOREA) from the Ministry of Foreign Affairs was hard, so I took it from the [German BSI Master List](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/ElekAusweise/CSCA/GermanMasterList.html), a list that collects CSCA certificates from many countries.
 
-Only when all three pass does it say PASS. If the chain can't be checked, it says UNVERIFIED, not PASS.
+All three pass: PASS. Any of them fails: FAIL. The chain can't be checked: UNVERIFIED. These only tell whether the data was forged or changed, not whether the passport itself is valid.
 
 ```java
 if (integrity.status() == Integrity.MISMATCH || signature.status() == Signature.INVALID
@@ -58,9 +58,7 @@ On PASS, the server doesn't store anything. It turns the data into an mdoc, the 
 
 The key stays in the Secure Enclave behind Face ID, and a verifier can ask for just one thing, like "over 21", without seeing the rest.
 
-Stack: Swift (SwiftUI, CoreNFC, Vision) for the iOS app, and Java 21 with Spring Boot, JMRTD and Bouncy Castle for the server.
-
-Standards: ICAO 9303 for the passport chip, and ISO/IEC 18013-5 for the digital ID.
+Stack: Swift (SwiftUI, CoreNFC, Vision) for the iOS app, and Java with Spring Boot, JMRTD and Bouncy Castle for the server.
 
 Server: <https://github.com/joonselim/passport_validate>  
 iOS app: <https://github.com/joonselim/passport_read>
