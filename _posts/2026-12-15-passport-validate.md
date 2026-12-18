@@ -41,7 +41,7 @@ But reading the chip proves nothing. Data can be copied or changed. To know the 
 
 Getting Korea's root certificate (CSCA-KOREA) from the Ministry of Foreign Affairs was hard, so I took it from the [German BSI Master List](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/ElekAusweise/CSCA/GermanMasterList.html), a list that collects CSCA certificates from many countries.
 
-All three pass: PASS. Any of them fails: FAIL. The chain can't be checked: UNVERIFIED. These only tell whether the data was forged or changed, not whether the passport itself is valid.
+Here, PASS, FAIL and UNVERIFIED check whether the data was forged or changed, not whether the passport itself is valid.
 
 ```java
 if (integrity.status() == Integrity.MISMATCH || signature.status() == Signature.INVALID
