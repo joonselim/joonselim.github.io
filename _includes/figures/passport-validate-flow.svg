@@ -1,0 +1,32 @@
+<figure class="fig">
+  <svg viewBox="0 0 600 96" role="img" aria-label="Flow: the iPhone scans the MRZ for DG1, reads the chip over NFC for DG2 and the SOD, the server verifies the data and issues a signed mdoc ID, and the iPhone shares only over 21">
+    <text class="t-m" x="52" y="14" text-anchor="middle">iPhone</text>
+    <rect class="box" x="0" y="22" width="104" height="60" rx="4"/>
+    <text class="t-b" x="52" y="47" text-anchor="middle">1. Scan MRZ</text>
+    <text class="t-m" x="52" y="66" text-anchor="middle">DG1</text>
+    <path class="ln" d="M104 52H116"/><path class="head" d="M124 52l-8 -4v8z"/>
+
+    <text class="t-m" x="176" y="14" text-anchor="middle">iPhone</text>
+    <rect class="box" x="124" y="22" width="104" height="60" rx="4"/>
+    <text class="t-b" x="176" y="47" text-anchor="middle">2. Read chip</text>
+    <text class="t-m" x="176" y="66" text-anchor="middle">DG2 + SOD</text>
+    <path class="ln" d="M228 52H240"/><path class="head" d="M248 52l-8 -4v8z"/>
+
+    <text class="t-m" x="300" y="14" text-anchor="middle">server</text>
+    <rect class="box-a" x="248" y="22" width="104" height="60" rx="4"/>
+    <text class="t-b t-a" x="300" y="47" text-anchor="middle">3. Verify</text>
+    <text class="t-m" x="300" y="66" text-anchor="middle">3 checks</text>
+    <path class="ln" d="M352 52H364"/><path class="head" d="M372 52l-8 -4v8z"/>
+
+    <text class="t-m" x="424" y="14" text-anchor="middle">server</text>
+    <rect class="box" x="372" y="22" width="104" height="60" rx="4"/>
+    <text class="t-b" x="424" y="47" text-anchor="middle">4. Issue ID</text>
+    <text class="t-m" x="424" y="66" text-anchor="middle">signed mdoc</text>
+    <path class="ln" d="M476 52H488"/><path class="head" d="M496 52l-8 -4v8z"/>
+
+    <text class="t-m" x="548" y="14" text-anchor="middle">iPhone</text>
+    <rect class="box" x="496" y="22" width="104" height="60" rx="4"/>
+    <text class="t-b" x="548" y="47" text-anchor="middle">5. Share</text>
+    <text class="t-m" x="548" y="66" text-anchor="middle">"over 21" only</text>
+  </svg>
+</figure>

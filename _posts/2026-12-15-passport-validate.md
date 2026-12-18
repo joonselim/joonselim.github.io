@@ -8,6 +8,8 @@ In October, I interviewed for a security engineering role. I built this to study
 
 Apple Wallet can hold an ID now, but neither of mine works. My North Carolina driver's license isn't supported, and Digital ID only takes US passports. So I built my own. I used my passport, because unlike my license, it has a chip signed by the country, so I can actually read the chip.
 
+{% include figures/passport-validate-flow.svg %}
+
 <figure class="post-figure" style="max-width: 320px; margin-left: auto; margin-right: auto;">
   <video autoplay muted loop playsinline poster="{{ '/assets/posts/passport-validate/demo-poster.jpg' | relative_url }}" style="width: 100%; display: block;">
     <source src="{{ '/assets/posts/passport-validate/demo.webm' | relative_url }}" type="video/webm">
