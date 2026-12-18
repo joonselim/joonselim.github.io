@@ -6,7 +6,7 @@ description: Reading my passport's chip over NFC, checking the data is real and 
 
 In October, I interviewed for a security engineering role. I built this to study for it, so I'm sharing it here.
 
-Apple Wallet can hold an ID now, but neither of mine works. My North Carolina driver's license isn't supported, and Digital ID only takes US passports. So I built my own prototype. I used my passport, because unlike my license, it has a chip signed by the country, so I can actually read the chip.
+Apple Wallet can hold an ID now, but neither of mine works. My North Carolina driver's license isn't supported, and Digital ID only takes US passports. So I built my own prototype. I used my passport, because unlike my license, it has a chip signed by the country, so I also got to try reading a chip.
 
 {% include figures/passport-validate-flow.svg %}
 
