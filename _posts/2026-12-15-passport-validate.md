@@ -39,6 +39,8 @@ But reading the chip proves nothing. Data can be copied or changed. To know the 
   <img src="{{ '/assets/posts/passport-validate/result.jpg' | relative_url }}" alt="Verification result: overall PASS, data integrity MATCH with SHA-256, SOD signature VALID, issuer trust TRUSTED with the chain built to CSCA Korea">
 </figure>
 
+The country's root certificate (here, CSCA-KOREA) comes from the [German BSI Master List](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/ElekAusweise/CSCA/GermanMasterList.html), a list of CSCA certificates from many countries that Germany collects and signs.
+
 Only when all three pass does it say PASS. If the chain can't be checked, it says UNVERIFIED, not PASS.
 
 ```java
