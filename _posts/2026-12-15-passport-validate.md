@@ -1,12 +1,12 @@
 ---
 title: "Passport Validate"
 category: project
-description: Reading my passport's chip over NFC, proving it is genuine, and turning it into a digital ID on my phone.
+description: Reading my passport's chip over NFC, checking the data is real and unchanged, and turning it into a digital ID on my phone.
 ---
 
 In October, I interviewed for a security engineering role. I built this to study for it, so I'm sharing it here.
 
-Apple Wallet can hold an ID now, but neither of mine works. My North Carolina driver's license isn't supported, and Digital ID only takes US passports. So I built my own. I used my passport, because unlike my license, it has a chip signed by the country, so I can actually read the chip.
+Apple Wallet can hold an ID now, but neither of mine works. My North Carolina driver's license isn't supported, and Digital ID only takes US passports. So I built my own prototype. I used my passport, because unlike my license, it has a chip signed by the country, so I can actually read the chip.
 
 {% include figures/passport-validate-flow.svg %}
 
@@ -29,7 +29,7 @@ First, the app scans the MRZ (Machine Readable Zone) with the camera. It's the t
 
 With the MRZ as the key, the phone opens the chip and reads it over NFC. This is the real data, and it gives DG2 and the SOD.
 
-But reading the chip proves nothing. Data can be copied or changed. To know the chip is genuine, the server checks three things (Passive Authentication, ICAO 9303):
+But reading the chip proves nothing. Data can be forged. To know the data came from the country and wasn't changed, the server checks three things (Passive Authentication, ICAO 9303):
 
 | Check | Function |
 | --- | --- |
