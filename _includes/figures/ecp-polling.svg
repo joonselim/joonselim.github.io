@@ -1,65 +1,66 @@
 <figure class="fig">
 <style>
-.ecp-f g[class^="ecp-"]{opacity:0;animation:15s linear infinite}
-.ecp-f g.ecp-1{animation-name:ecp-1}
-.ecp-f g.ecp-2{animation-name:ecp-2}
-.ecp-f g.ecp-3{animation-name:ecp-3}
+.ecp-f g[class^="ecp-"]{opacity:0;animation:12s linear infinite}
 .ecp-f g.ecp-p{animation-name:ecp-p}
-.ecp-f g.ecp-4{animation-name:ecp-4}
 .ecp-f g.ecp-5{animation-name:ecp-5}
-.ecp-f .sf-ecp g[class^="ecp-"]{animation-delay:-10s}
-.ecp-f .la-ecp g[class^="ecp-"]{animation-delay:-5s}
-@keyframes ecp-1{0%,0.33%{opacity:0;transform:translateX(-90px)}1.00%{opacity:1}4.00%{opacity:1}4.67%,100%{opacity:0;transform:translateX(90px)}}
-@keyframes ecp-2{0%,5.00%{opacity:0;transform:translateX(-65px)}5.67%{opacity:1}12.00%{opacity:1}12.67%,100%{opacity:0;transform:translateX(65px)}}
-@keyframes ecp-3{0%,13.00%{opacity:0;transform:translateX(-90px)}13.67%{opacity:1}16.67%{opacity:1}17.33%,100%{opacity:0;transform:translateX(90px)}}
-@keyframes ecp-p{0%,17.33%{opacity:0}18.67%,32%{opacity:1}33%,100%{opacity:0}}
-@keyframes ecp-4{0%,19.67%{opacity:0;transform:translateX(-90px)}20.33%{opacity:1}23.33%{opacity:1}24.00%,100%{opacity:0;transform:translateX(90px)}}
-@keyframes ecp-5{0%,24.33%{opacity:0;transform:translateX(70px)}25.00%{opacity:1}30.67%{opacity:1}31.33%,100%{opacity:0;transform:translateX(-70px)}}
+.ecp-f .sf-ecp g[class^="ecp-"]{animation-delay:-8s}
+.ecp-f .la-ecp g[class^="ecp-"]{animation-delay:-4s}
+@keyframes ecp-p{0%,13.33%{opacity:0}15.00%,30.83%{opacity:1}32.50%,100%{opacity:0}}
+@keyframes ecp-5{0%,17.50%{opacity:0;transform:translateX(70px)}18.33%{opacity:1}30.00%{opacity:1}30.83%,100%{opacity:0;transform:translateX(-70px)}}
+.ecp-f .poll{animation:ecp-poll 3s linear infinite}
+@keyframes ecp-poll{from{transform:translateX(0)}to{transform:translateX(156px)}}
 @media (prefers-reduced-motion:reduce){
-.ecp-f g[class^="ecp-"]{animation:none}
-.ecp-f .ecp-2,.ecp-f .ecp-p{opacity:1}
+.ecp-f g[class^="ecp-"],.ecp-f .poll{animation:none}
+.ecp-f .ecp-p{opacity:1}
 }
 </style>
-<svg class="ecp-f" viewBox="0 0 560 300" role="img" aria-label="Three readers: a car, a bus in San Francisco and a bus in LA. Each polls for A, sends an ECP frame with its own TCI, then polls for B. The iPhone answers with the car key, Clipper and TAP">
+<svg class="ecp-f" viewBox="0 0 560 300" role="img" aria-label="Three readers: a car, a bus in San Francisco and a bus in LA. Each sends a polling loop of A and an ECP frame with its own TCI. The iPhone answers with the car key, Clipper and TAP">
+  <defs>
+    <linearGradient id="ecp-grad" gradientUnits="userSpaceOnUse" x1="140" y1="0" x2="400" y2="0"><stop offset="0" stop-color="#000"/><stop offset=".08" stop-color="#fff"/><stop offset=".92" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+    <mask id="ecp-fade" maskUnits="userSpaceOnUse" x="140" y="0" width="260" height="300"><rect x="140" y="0" width="260" height="300" fill="url(#ecp-grad)"/></mask>
+  </defs>
   <rect class="box" x="410" y="10" width="140" height="280"/>
   <text x="480" y="34" text-anchor="middle">iPhone</text>
   <rect class="box" x="10" y="45" width="120" height="60"/>
   <text x="70" y="72" text-anchor="middle">Car</text>
   <text class="t-m" x="70" y="91" text-anchor="middle">door</text>
   <line class="ln" x1="140" y1="75" x2="400" y2="75"/>
+  <g mask="url(#ecp-fade)"><g class="poll">
+    <text class="t-b t-a" x="49" y="65" text-anchor="middle">ECP 01 00 01</text><text x="125" y="65" text-anchor="middle">A</text>
+    <text class="t-b t-a" x="205" y="65" text-anchor="middle">ECP 01 00 01</text><text x="281" y="65" text-anchor="middle">A</text>
+    <text class="t-b t-a" x="361" y="65" text-anchor="middle">ECP 01 00 01</text><text x="437" y="65" text-anchor="middle">A</text>
+  </g></g>
   <text class="t-m" x="480" y="80" text-anchor="middle">Car key</text>
   <g class="car-ecp">
-    <g class="ecp-1"><text x="270" y="65" text-anchor="middle">A?</text></g>
-    <g class="ecp-2"><text class="t-b t-a" x="270" y="65" text-anchor="middle">ECP 01 00 01</text></g>
-    <g class="ecp-3"><text x="270" y="65" text-anchor="middle">B?</text></g>
     <g class="ecp-p"><rect class="box-a" x="430" y="62" width="100" height="26"/><text class="t-b t-a" x="480" y="80" text-anchor="middle">Car key</text></g>
-    <g class="ecp-4"><text x="270" y="65" text-anchor="middle">A?</text></g>
     <g class="ecp-5"><text class="t-b t-a" x="270" y="95" text-anchor="middle">Car key</text></g>
   </g>
   <rect class="box" x="10" y="130" width="120" height="60"/>
   <text x="70" y="157" text-anchor="middle">Bus</text>
   <text class="t-m" x="70" y="176" text-anchor="middle">San Francisco</text>
   <line class="ln" x1="140" y1="160" x2="400" y2="160"/>
+  <g mask="url(#ecp-fade)"><g class="poll">
+    <text class="t-b t-a" x="49" y="150" text-anchor="middle">ECP 03 00 07</text><text x="125" y="150" text-anchor="middle">A</text>
+    <text class="t-b t-a" x="205" y="150" text-anchor="middle">ECP 03 00 07</text><text x="281" y="150" text-anchor="middle">A</text>
+    <text class="t-b t-a" x="361" y="150" text-anchor="middle">ECP 03 00 07</text><text x="437" y="150" text-anchor="middle">A</text>
+  </g></g>
   <text class="t-m" x="480" y="165" text-anchor="middle">Clipper</text>
   <g class="sf-ecp">
-    <g class="ecp-1"><text x="270" y="150" text-anchor="middle">A?</text></g>
-    <g class="ecp-2"><text class="t-b t-a" x="270" y="150" text-anchor="middle">ECP 03 00 07</text></g>
-    <g class="ecp-3"><text x="270" y="150" text-anchor="middle">B?</text></g>
     <g class="ecp-p"><rect class="box-a" x="430" y="147" width="100" height="26"/><text class="t-b t-a" x="480" y="165" text-anchor="middle">Clipper</text></g>
-    <g class="ecp-4"><text x="270" y="150" text-anchor="middle">A?</text></g>
     <g class="ecp-5"><text class="t-b t-a" x="270" y="180" text-anchor="middle">Clipper</text></g>
   </g>
   <rect class="box" x="10" y="215" width="120" height="60"/>
   <text x="70" y="242" text-anchor="middle">Bus</text>
   <text class="t-m" x="70" y="261" text-anchor="middle">LA</text>
   <line class="ln" x1="140" y1="245" x2="400" y2="245"/>
+  <g mask="url(#ecp-fade)"><g class="poll">
+    <text class="t-b t-a" x="49" y="235" text-anchor="middle">ECP 03 00 05</text><text x="125" y="235" text-anchor="middle">A</text>
+    <text class="t-b t-a" x="205" y="235" text-anchor="middle">ECP 03 00 05</text><text x="281" y="235" text-anchor="middle">A</text>
+    <text class="t-b t-a" x="361" y="235" text-anchor="middle">ECP 03 00 05</text><text x="437" y="235" text-anchor="middle">A</text>
+  </g></g>
   <text class="t-m" x="480" y="250" text-anchor="middle">TAP</text>
   <g class="la-ecp">
-    <g class="ecp-1"><text x="270" y="235" text-anchor="middle">A?</text></g>
-    <g class="ecp-2"><text class="t-b t-a" x="270" y="235" text-anchor="middle">ECP 03 00 05</text></g>
-    <g class="ecp-3"><text x="270" y="235" text-anchor="middle">B?</text></g>
     <g class="ecp-p"><rect class="box-a" x="430" y="232" width="100" height="26"/><text class="t-b t-a" x="480" y="250" text-anchor="middle">TAP</text></g>
-    <g class="ecp-4"><text x="270" y="235" text-anchor="middle">A?</text></g>
     <g class="ecp-5"><text class="t-b t-a" x="270" y="265" text-anchor="middle">TAP</text></g>
   </g>
 </svg>
