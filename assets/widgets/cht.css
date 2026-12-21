@@ -1,0 +1,18 @@
+/* LeetCode 3500 post: convex hull trick loop and DP stepper. Builds on dp.css. */
+.cht-lines svg { display: block; width: 100%; height: auto; max-width: 560px; margin: 0 auto; }
+.ch-axis { stroke: var(--rule); stroke-width: 1; }
+.ch-l { stroke: var(--muted); stroke-width: 1.5; transition: opacity .3s, stroke .3s; }
+.ch-l.win, .ch-l.new { stroke: var(--accent); stroke-width: 2.25; }
+.ch-l.new:not(.win) { stroke-dasharray: 6 4; }
+.ch-l.gone { opacity: .3; stroke-dasharray: 3 4; }
+.ch-x { stroke: var(--text); stroke-width: 1; stroke-dasharray: 3 3; }
+.ch-dot { fill: var(--accent); stroke: var(--bg); stroke-width: 1.5; transition: cx .4s, cy .4s; }
+.ch-x { transition: x1 .4s, x2 .4s; }
+.cht-lines.anim .ch-l, .cht-lines.anim .ch-x, .cht-lines.anim .ch-dot { opacity: 0; }
+.cht-lines.anim .on { opacity: 1; }
+.cht-lines.anim .ch-l.on.gone { opacity: .3; }
+.cd-q { margin-top: 2px; display: flex; flex-wrap: wrap; gap: 4px; }
+.cd-ln { font: 12.5px var(--dp-mono); padding: 3px 8px; border: 1px solid var(--rule); border-radius: 4px; }
+.cd-ln.win { border: 1.5px solid var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--bg)); }
+.cd-ln.new { border: 1.5px dashed var(--accent); }
+.cd-ln.gone { color: var(--muted); text-decoration: line-through; border-style: dashed; }

@@ -128,7 +128,7 @@ class Solution:
         return ans
 ```
 
-## Step through it
+## Step through
 
 Each query takes three steps: find the blocks, ask the tree, then check the two ends.
 

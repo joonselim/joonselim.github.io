@@ -59,7 +59,7 @@ class Solution:
         return ans % mod
 ```
 
-## Step through it
+## Step through
 
 Each step processes one number. Rows are the GCD of `seq1`, columns the GCD of `seq2`. The cells that changed are filled.
 

@@ -79,7 +79,7 @@ class Solution:
         return ans
 ```
 
-## Step through it
+## Step through
 
 Each step runs one pass of a loop. The cells that are read are outlined, and the cell that is written is filled.
 

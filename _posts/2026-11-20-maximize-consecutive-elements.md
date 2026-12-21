@@ -50,7 +50,7 @@ class Solution:
 
 The order of the two lines matters. If `dp[x]` were updated first, `dp[x+1]` would read a run that already uses this `x`, and one number would count twice, as both `x` and `x+1`.
 
-## Step through it
+## Step through
 
 Each step runs one line of the loop. The cells that are read are outlined, and the cell that is written is filled.
 
