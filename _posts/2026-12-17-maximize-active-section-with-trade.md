@@ -1,5 +1,5 @@
 ---
-title: "Segment Tree: Maximize Active Section with Trade II"
+title: "Segment Tree"
 date: 2026-12-17 12:00:00
 category: cs-basics
 description: Blocks, prefix sums, binary search and a segment tree for LeetCode 3501, stepped through visually.

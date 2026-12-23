@@ -1,5 +1,5 @@
 ---
-title: "DP: Subsequences With Equal GCD"
+title: "Dynamic Programming 2"
 date: 2026-12-10 12:00:00
 category: cs-basics
 description: A DP over (GCD of seq1, GCD of seq2) states for LeetCode 3336, stepped through visually.

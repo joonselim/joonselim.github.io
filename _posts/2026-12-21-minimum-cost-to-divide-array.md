@@ -1,5 +1,5 @@
 ---
-title: "Convex Hull Trick: Minimum Cost to Divide Array Into Subarrays"
+title: "Convex Hull Trick"
 date: 2026-12-21 12:00:00
 category: cs-basics
 description: Prefix sums, a DP from the back, and the convex hull trick for LeetCode 3500, stepped through visually.

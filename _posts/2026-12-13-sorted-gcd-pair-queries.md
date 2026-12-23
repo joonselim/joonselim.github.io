@@ -1,5 +1,5 @@
 ---
-title: "Inclusion-Exclusion: Sorted GCD Pair Queries"
+title: "Inclusion-Exclusion"
 date: 2026-12-13 12:00:00
 category: cs-basics
 description: Counting GCD pairs with inclusion-exclusion, then prefix sums and binary search, for LeetCode 3312.
