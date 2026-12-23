@@ -1,0 +1,33 @@
+<figure class="fig">
+<style>
+.fig svg .lead{stroke-dasharray:.1 5;stroke-width:2;stroke-linecap:round}
+.fig svg .rule{opacity:.3}
+</style>
+<svg viewBox="30 0 490 208" role="img" aria-label="A battery next to a table. 4.35 V: full. 3.20 V: iOS turns off, Express Mode still works. 2.95 V: Express Mode turns off too. 2.45 V: cut off to protect the battery">
+  <rect class="box" x="65" y="8" width="30" height="10"/>
+  <path class="ln" d="M40 76 V18 H120 V76"/>
+  <path class="ln" d="M40 76 q10 -7 20 0 t20 0 t20 0 t20 0"/>
+  <path class="ln" d="M40 87 q10 -7 20 0 t20 0 t20 0 t20 0"/>
+  <path class="ln" d="M40 87 V200 H120 V87"/>
+  <rect class="box-a" x="40" y="179" width="80" height="7"/>
+  <line class="ln" x1="40" y1="193" x2="120" y2="193"/>
+  <text class="t-b" x="218" y="27">Battery</text>
+  <text class="t-b" x="282" y="27">iPhone</text>
+  <line class="ln-m rule" x1="218" y1="42" x2="520" y2="42"/>
+  <path class="ln-m lead" d="M126 28 H146 L196 62 H208"/>
+  <text x="218" y="67">4.35 V</text>
+  <text x="282" y="67">Full</text>
+  <line class="ln-m rule" x1="218" y1="82" x2="520" y2="82"/>
+  <path class="ln-a lead" d="M126 182.5 H140 L196 102 H208"/>
+  <text class="t-b t-a" x="218" y="107">3.20 V</text>
+  <text class="t-b t-a" x="282" y="107">iOS off, Express Mode still works</text>
+  <line class="ln-m rule" x1="218" y1="122" x2="520" y2="122"/>
+  <path class="ln-m lead" d="M126 189.5 H150 L196 142 H208"/>
+  <text x="218" y="147">2.95 V</text>
+  <text x="282" y="147">Express Mode off too</text>
+  <line class="ln-m rule" x1="218" y1="162" x2="520" y2="162"/>
+  <path class="ln-m lead" d="M126 196.5 H160 L196 182 H208"/>
+  <text x="218" y="187">2.45 V</text>
+  <text x="282" y="187">Cut off to protect the battery</text>
+</svg>
+</figure>
