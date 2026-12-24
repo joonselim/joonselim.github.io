@@ -1,6 +1,6 @@
 // Press W and something hand-drawn joins the sky. Pressed several times in a row,
 // that many come, a moment apart, up to one of each kind.
-// With `idle`, a balloon also comes by itself after 15 quiet seconds.
+// With `idle`, the next one also comes by itself after 15 quiet seconds.
 import { INK, at, draw, trace } from "./ink.js";
 import { balloon } from "./balloon.js";
 import { cloud, moon, rocket, stars } from "./others.js";
@@ -114,11 +114,18 @@ export function sky({ idle = false } = {}) {
     if (frame === null) { size(); last = performance.now(); frame = requestAnimationFrame(tick); }
   };
 
+  // W and the quiet both go through ORDER, from wherever the other left off.
+  const next = (own) => {
+    while (things.some((o) => o.make === ORDER[turn])) turn = (turn + 1) % ORDER.length;
+    add(ORDER[turn], own);
+    turn = (turn + 1) % ORDER.length;
+  };
+
   // Something that came by itself; it leaves as soon as the visitor is back.
   const wait = (ms = IDLE) => {
     if (!idle) return;
     clearTimeout(quiet);
-    quiet = setTimeout(() => { if (!things.length) add(balloon, true); }, ms);
+    quiet = setTimeout(() => { if (!things.length) next(true); }, ms);
   };
 
   // Let the next one in, then hold the rest back for a moment.
@@ -126,9 +133,7 @@ export function sky({ idle = false } = {}) {
     gap = null;
     if (!queued) return;
     queued--;
-    while (things.some((o) => o.make === ORDER[turn])) turn = (turn + 1) % ORDER.length;
-    add(ORDER[turn], false);
-    turn = (turn + 1) % ORDER.length;
+    next(false);
     gap = setTimeout(release, 700 + Math.random() * 800);
   };
 

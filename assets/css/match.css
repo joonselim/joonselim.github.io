@@ -13,8 +13,8 @@ body { font-family: "DM Sans", ui-sans-serif, -apple-system, system-ui, sans-ser
 .side, .post-list { font-weight: 450; letter-spacing: -.006em; }
 .post-list li > a, .side a[aria-current] { font-weight: 500; }
 .post-list .lead { margin-bottom: 0; }
-.post-list .lead p { position: relative; padding-left: 20px; color: var(--faint); }
-.post-list .lead p::before { content: ""; position: absolute; left: 2px; top: 5px; width: 8px; height: 11px; border: solid #bdbdba; border-width: 0 0 1px 1px; }
+.post-list .lead p { position: relative; padding-left: 28px; color: var(--faint); }
+.post-list .lead p::before { content: ""; position: absolute; left: 10px; top: 5px; width: 8px; height: 11px; border: solid #bdbdba; border-width: 0 0 1px 1px; }
 .side .about-link { margin: 0 0 24px; }
 .side a:hover, .post-list li:hover > a { color: var(--link); }
 
