@@ -1,5 +1,6 @@
 // Press W and something hand-drawn joins the sky. Pressed several times in a row,
 // that many come, a moment apart, up to one of each kind.
+// On a phone-sized screen, rubbing the page up and down does what W does.
 // With `idle`, the next one also comes by itself after 15 quiet seconds.
 import { INK, at, draw, trace } from "./ink.js";
 import { balloon } from "./balloon.js";
@@ -7,6 +8,7 @@ import { cloud, moon, rocket, stars } from "./others.js";
 
 const ORDER = [balloon, cloud, stars, moon, rocket];
 const IDLE = 15000;
+const PHONE = "(max-width: 560px)";
 const CROWD = 3; // from this many on there is a way to turn it all off
 
 // A hand-drawn box with "turn off" written in it, 78 by 28.
@@ -51,6 +53,25 @@ function textLines() {
     }
   }
   return rects;
+}
+
+// Three strokes in turn, down-up-down or up-down-up, within a second.
+function rub(done) {
+  const FAR = 28; // px; anything shorter is a shaky finger
+  let dir = 0, end = null, endAt = 0, began = [];
+  return {
+    reset() { dir = 0; end = null; began = []; },
+    move(y, now) {
+      if (end === null) { end = y; endAt = now; return; }
+      const by = y - end;
+      if (dir && by * dir >= 0) { end = y; endAt = now; return; } // still the same way
+      if (Math.abs(by) < FAR) return;
+      dir = Math.sign(by);
+      began = [...began.slice(-2), endAt];
+      end = y; endAt = now;
+      if (began.length === 3 && now - began[0] <= 1000) { began = []; done(); }
+    },
+  };
 }
 
 export function sky({ idle = false } = {}) {
@@ -137,13 +158,34 @@ export function sky({ idle = false } = {}) {
     gap = setTimeout(release, 700 + Math.random() * 800);
   };
 
+  const ask = () => {
+    if (things.length + queued >= ORDER.length) return;
+    queued++;
+    if (gap === null) release();
+  };
+
   const onKey = (e) => {
     // e.code, so it also works with a Korean keyboard layout.
     if (e.code !== "KeyW" || e.repeat || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.target.closest?.("input, textarea, select, [contenteditable]")) return;
-    if (things.length + queued >= ORDER.length) return;
-    queued++;
-    if (gap === null) release();
+    ask();
+  };
+
+  // Both the finger and what it scrolls are watched, since some phones report
+  // the finger only now and then while the page is scrolling.
+  const rubbed = () => { finger.reset(); page.reset(); ask(); };
+  const finger = rub(rubbed), page = rub(rubbed);
+  let touching = false;
+  const onTouch = (e) => {
+    const one = e.touches.length === 1 && matchMedia(PHONE).matches;
+    if (!one || e.type === "touchstart") { finger.reset(); page.reset(); }
+    touching = one;
+    if (one) finger.move(e.touches[0].clientY, e.timeStamp);
+  };
+  const onScroll = (e) => {
+    if (!touching) return;
+    const el = e.target === document ? document.scrollingElement : e.target;
+    page.move(el.scrollTop, e.timeStamp);
   };
   const onActive = (e) => {
     if (e.type === "mousemove") {
@@ -173,7 +215,8 @@ export function sky({ idle = false } = {}) {
   };
 
   const opts = { passive: true, capture: true };
-  const on = [["keydown", onKey], ...["mousemove", "pointerdown", "keydown", "wheel", "touchstart", "scroll", "resize"].map((n) => [n, onActive]), ["scroll", onMove], ["resize", onMove]];
+  const on = [["keydown", onKey], ...["mousemove", "pointerdown", "keydown", "wheel", "touchstart", "scroll", "resize"].map((n) => [n, onActive]), ["scroll", onMove], ["resize", onMove],
+    ...["touchstart", "touchmove", "touchend", "touchcancel"].map((n) => [n, onTouch]), ["scroll", onScroll]];
   on.forEach(([n, f]) => addEventListener(n, f, opts));
   wait();
   return () => {
