@@ -2,7 +2,7 @@
 title: "Convex Hull Trick"
 date: 2026-12-21 12:00:00
 category: cs-basics
-description: "Algorithm review: Convex Hull Trick"
+description: "Algorithm review for the day"
 ---
 
 At first, I solved this one with prefix sums + DP in O(n²) (with a lot of help from AI, of course).

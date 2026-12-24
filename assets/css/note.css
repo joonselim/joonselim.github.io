@@ -21,7 +21,7 @@
 }
 
 body {
-  display: grid; grid-template-columns: 96px minmax(0, 673px); column-gap: 56px;
+  display: grid; grid-template: auto 1fr / 96px minmax(0, 673px); column-gap: 56px;
   max-width: none; min-height: 100vh; min-height: 100svh;
   margin: 0; padding: 56px;
   font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; /* same as joonse.com */
@@ -42,7 +42,7 @@ body {
 .about p { margin: 28px 0 0; }
 .post-list {
   --above: 0px; --below: 78px;
-  max-height: clamp(260px, 100svh - 112px, 702px); /* about 20 posts, then the fade */
+  max-height: clamp(260px, 100svh - 176px, 702px); /* about 20 posts, then the fade */
   margin: 0 -8px; padding: 0 8px; border: 0;
   overflow-y: auto; scrollbar-width: none;
   mask-image: linear-gradient(transparent, #000 var(--above), #000 calc(100% - var(--below)), transparent);
@@ -92,6 +92,9 @@ h2:hover > .anchor { transition-delay: .3s; }
 :is(.about, .post-body > :is(p, ul, ol, table, blockquote), figcaption) a:hover { color: var(--strong); }
 
 .back { margin-top: 28px; font-size: inherit; color: var(--muted); }
+.site-footer { grid-column: 2; align-self: end; padding: 40px 0 0; color: var(--muted); font-size: 12px; }
+.site-footer a { color: inherit; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+.site-footer a:hover { color: var(--link, var(--strong)); }
 
 ::selection { background: rgb(140 155 165 / .25); }
 :is(.side, .post-list, .about, .post-header, .post-body > :is(p, ul, ol)) a:focus-visible, .back:focus-visible { outline: 1px dotted var(--faint); outline-offset: 2px; border-radius: 2px; }
@@ -112,10 +115,11 @@ h2:hover > .anchor { transition-delay: .3s; }
   .anchor { left: -20px; width: 20px; }
   body { display: flex; flex-direction: column; padding: 28px 20px; }
   .side { position: static; align-self: stretch; width: auto; margin: 0 0 28px; padding-bottom: 20px; border-bottom: 1px solid var(--rule); display: flex; flex-wrap: wrap; gap: 0 18px; text-align: left; }
+  .site-footer { align-self: auto; margin-top: auto; }
   .page { padding: 0; border: 0; max-width: 616px; }
   .post-list li { padding: 4px 0; line-height: 24px; justify-content: space-between; }
   .side .about-link { margin: 0; }
-  .post-list { max-height: max(260px, 100svh - 144px); }
+  .post-list { max-height: max(260px, 100svh - 196px); }
   .post-list .dots { display: none; }
   .post-list .lead > a { flex: 1 1 0; }
   .post-header h1 { font-size: 15px; }
