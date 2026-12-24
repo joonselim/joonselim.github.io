@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang }}">
+<html lang="{{ site.lang }}" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,6 +9,10 @@
   <link rel="icon" href="{{ '/assets/favicon-32.png' | relative_url }}" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/note.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/match.css' | relative_url }}">
+  <script src="{{ '/assets/js/note.js' | relative_url }}"></script>
+  <script type="speculationrules">{"prefetch": [{"where": {"href_matches": "/*"}, "eagerness": "moderate"}]}</script>
   {% if site.google_analytics and jekyll.environment == 'production' %}
   <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
   <script>
@@ -20,14 +24,23 @@
   {% endif %}
 </head>
 <body>
-  <header class="site-header">
-    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-  </header>
-  <main>
-    {{ content }}
-  </main>
-  <footer class="site-footer">
-    © {{ 'now' | date: '%Y' }} {{ site.title }}
-  </footer>
+  <nav class="side" aria-label="Site">
+    <a class="about-link" href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>about</a>
+    <a href="{{ '/' | relative_url }}" data-category=""{% if page.url == '/' %} aria-current="true"{% endif %}>all</a>
+    {% for cat in site.post_categories %}<a href="{{ '/' | relative_url }}#{{ cat.key }}" data-category="{{ cat.key }}"{% if cat.also %} data-also="{{ cat.also }}"{% endif %}{% if page.categories contains cat.key or cat.also and page.categories contains cat.also %} aria-current="true"{% endif %}>{{ cat.name | downcase | escape }}</a>
+    {% endfor %}
+  </nav>
+  <div class="page">
+  <div class="content">
+    <main>
+      {{ content }}
+    </main>
+  </div>
+  </div>
+  <script type="module">
+    // Shared with joonse.com. Comes by itself on the list only, never over a post being read.
+    import { sky } from "{{ '/assets/js/sky/sky.js' | relative_url }}";
+    sky({ idle: {% if page.url == '/' %}true{% else %}false{% endif %} });
+  </script>
 </body>
 </html>

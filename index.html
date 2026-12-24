@@ -1,27 +1,15 @@
 ---
 layout: default
 ---
-<section class="intro">
-  <h1>Hi, I’m Joonse Lim.</h1>
-  <p>Notes on Fintech/Payments.</p>
-  <ul class="links">
-    {% for link in site.links %}<li><a href="{{ link.url }}">{{ link.name }}</a></li>{% endfor %}
-  </ul>
-</section>
-
-<section class="posts">
-  <h2>Writing</h2>
-  <nav class="category-menu" aria-label="Categories">
-    <a href="#" data-category="" aria-current="true">All</a>
-    {% for cat in site.post_categories %}<a href="#{{ cat.key }}" data-category="{{ cat.key }}">{{ cat.name }}</a>{% endfor %}
-  </nav>
-  <ul class="post-list">
+<h1 class="sr-only">{{ site.title }}</h1>
+<section aria-label="Writing">
+  <ul class="post-list" id="posts">
     {% for post in site.posts %}
-    <li data-category="{{ post.categories | join: ' ' }}">
-      <span class="num">{{ forloop.rindex }}</span>
+    <li data-category="{{ post.categories | join: ' ' }}"{% if forloop.first %} class="lead"{% endif %}>
       <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-      {% assign cat = site.post_categories | where: "key", post.categories.first | first %}{% if cat %}<span class="cat">{{ cat.name }}</span>{% endif %}
-      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+      <span class="dots" aria-hidden="true"></span>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d' }}{% assign y = post.date | date: '%Y' %}{% assign newest = site.posts.first.date | date: '%Y' %}{% if y != newest %}, {{ y }}{% endif %}</time>
+      {% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}
     </li>
     {% else %}
     <li class="empty">No posts yet.</li>
@@ -31,28 +19,50 @@ layout: default
 
 <script>
 (function () {
-  var links = document.querySelectorAll('.category-menu a');
+  var links = document.querySelectorAll('.side a[data-category]');
   var rows = document.querySelectorAll('.post-list li[data-category]');
+  var list = document.getElementById('posts');
+
+  // Fade whichever edge has more posts past it.
+  function fade() {
+    var below = list.scrollHeight - list.clientHeight - list.scrollTop;
+    list.style.setProperty('--above', Math.min(list.scrollTop, 78) + 'px');
+    list.style.setProperty('--below', Math.max(0, Math.min(below, 78)) + 'px');
+  }
+  list.addEventListener('scroll', fade, { passive: true });
+  addEventListener('resize', fade);
+
   function apply() {
     var key = decodeURIComponent(location.hash.slice(1));
-    var known = Array.prototype.some.call(links, function (a) { return a.dataset.category === key; });
-    if (!known) key = '';
+    var link = Array.prototype.find.call(links, function (a) { return a.dataset.category === key || a.dataset.also === key; });
+    var keys = link ? [link.dataset.category, link.dataset.also] : [''];
+    key = keys[0];
     links.forEach(function (a) {
       if (a.dataset.category === key) a.setAttribute('aria-current', 'true');
       else a.removeAttribute('aria-current');
     });
-    document.querySelector('.post-list').classList.toggle('filtered', key !== '');
-    rows.forEach(function (li) { li.hidden = key !== '' && li.dataset.category.split(' ').indexOf(key) === -1; });
+    rows.forEach(function (li) { li.hidden = key !== '' && !li.dataset.category.split(' ').some(function (c) { return keys.indexOf(c) !== -1; }); });
+    // The newest post in view also shows its description.
+    var lead = list.querySelector('li:not([hidden])');
+    rows.forEach(function (li) { li.classList.toggle('lead', li === lead); });
+    list.scrollTop = 0;
+    fade();
   }
   links.forEach(function (a) {
     a.addEventListener('click', function (e) {
       e.preventDefault();
       var key = a.dataset.category;
+      if (a.hasAttribute('aria-current')) return;
       history.replaceState(null, '', location.pathname + location.search + (key ? '#' + key : ''));
-      apply();
+      fadeContent(apply);
     });
   });
-  window.addEventListener('hashchange', apply);
+  window.addEventListener('hashchange', function () { fadeContent(apply); });
   apply();
+
+  // Coming back from a post keeps your place in the list.
+  var nav = performance.getEntriesByType('navigation')[0];
+  if (nav && nav.type === 'back_forward') list.scrollTop = +sessionStorage.getItem('list-scroll') || 0;
+  addEventListener('pagehide', function () { sessionStorage.setItem('list-scroll', list.scrollTop); });
 })();
 </script>

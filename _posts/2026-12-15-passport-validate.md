@@ -1,7 +1,7 @@
 ---
 title: "Passport Validate"
 category: project
-description: Reading my passport's chip over NFC, checking the data is real and unchanged, and turning it into a digital ID on my phone.
+description: "Reading my passport's chip over NFC and turning it into a digital ID on my phone"
 ---
 
 In October, I interviewed for a security engineering role. I built this to study for it, so I'm sharing it here.

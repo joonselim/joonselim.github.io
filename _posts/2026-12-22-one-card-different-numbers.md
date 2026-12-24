@@ -7,7 +7,7 @@ description: The same card gets a different number on each Apple device. I check
 
 I'm going to study a [Visa case study](https://www.visa.com/vcom-assets/content/dam/visa/reimagine-visa/solutions/documents/apple-pay-case-study.pdf). It's about adding a card on an iPhone and getting it on the other devices all at once.
 
-I was already curious about this. Wallet passes are identified by [passTypeIdentifier and serialNumber together](https://developer.apple.com/documentation/walletpasses/building-a-pass), so I thought the number should be different even when the same card goes on several devices. (The case study doesn't cover this, but [Apple's doc](https://support.apple.com/guide/security/card-provisioning-security-overview-sec0f005981a/web) says nothing is copied from the original device, and a unique number is made and stored instead.)
+I was already curious about this. Wallet passes are identified by `passTypeIdentifier` and `serialNumber` together ([link](https://developer.apple.com/documentation/walletpasses/building-a-pass)), so I thought the number should be different even when the same card goes on several devices. (The case study doesn't cover this, but [Apple's doc](https://support.apple.com/guide/security/card-provisioning-security-overview-sec0f005981a/web) says nothing is copied from the original device, and a unique number is made and stored instead.)
 
 ---
 

@@ -2,7 +2,7 @@
 title: "Using Apple Wallet at 0% battery"
 date: 2026-12-23 12:00:00
 category: wallet-pay
-description: I drained my iPhone to 0% and tapped it on a bus. Why a transit card still works when the phone is off.
+description: "Drained my phone battery to 0% to see if a card still works when the phone is dead"
 ---
 
 I got curious while studying [ECP](/posts/how-iphone-picks-the-right-card/). There were times my phone died on the way home, but NFC was still alive, so I could tap my transit card and get home. iPhone is supposed to do this too with Express Mode, so I wanted to try it.

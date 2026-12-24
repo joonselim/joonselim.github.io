@@ -1,0 +1,37 @@
+/* Loaded last: everything shared with joonse.com. Keep the two in step. */
+@font-face { font-family: "DM Sans"; src: url("../fonts/dm-sans.woff2") format("woff2"); font-weight: 100 1000; font-display: swap; }
+:root { --bg: #fff; --card: #fff; --text: #111; --strong: #111; --muted: #757572; --faint: #939390; --rule: #e6e6e4; --dots: #cfcfca; --accent: #54769b; --link: var(--accent); }
+:is(.apf, .bfs, .dp, .ht, .ll, .sha, .wim, .wp) { --bg: #fff; }
+body { font-family: "DM Sans", ui-sans-serif, -apple-system, system-ui, sans-serif; font-size: 14px; line-height: 24px; }
+
+/* No rules or dot leaders: spacing and alignment do that job. */
+@media (min-width: 861px) { body { grid-template-columns: 96px minmax(0, 617px); } }
+.page { padding-left: 0; border-left: 0; }
+.post-list .dots { background: none; }
+
+/* Menu and list */
+.side, .post-list { font-weight: 450; letter-spacing: -.006em; }
+.post-list li > a, .side a[aria-current] { font-weight: 500; }
+.post-list .lead { margin-bottom: 0; }
+.post-list .lead p { position: relative; padding-left: 20px; color: var(--faint); }
+.post-list .lead p::before { content: ""; position: absolute; left: 2px; top: 5px; width: 8px; height: 11px; border: solid #bdbdba; border-width: 0 0 1px 1px; }
+.side .about-link { margin: 0 0 24px; }
+.side a:hover, .post-list li:hover > a { color: var(--link); }
+
+/* Posts: one size throughout; only weight tells title, heading and text apart. */
+.post-header { margin-bottom: 22px; }
+.post-header h1, .about h1, .post-body, .post-body > :is(h2, h3), .about { font-size: 14px; line-height: 24px; letter-spacing: 0; }
+.post-header h1, .about h1 { font-weight: 700; text-wrap: balance; }
+.post-body > :is(h2, h3), .post-body > :is(p, ul, ol, table, blockquote) strong { font-weight: 550; }
+/* A hairline runs from the heading to the edge of the column. */
+.post-body > h2 { display: flex; align-items: center; gap: 8px; margin: 52px 0 12px; }
+.post-body > h2::after { content: ""; flex: 1; height: 1px; background: #f2f2f2; }
+.post-body > h3 { margin: 28px 0 8px; }
+.post-body > :is(p, ul, ol) { margin-bottom: 15px; }
+.post-body > :is(p, ul, ol, table, blockquote) code { padding: .15em .3em; border-radius: 4px; background: rgba(0, 0, 0, .04); color: rgba(0, 0, 0, .75); font-size: .9em; }
+:is(.about, .post-body > :is(p, ul, ol, table, blockquote), figcaption) a { color: inherit; text-decoration-color: #c4c4be; }
+:is(.about, .post-body > :is(p, ul, ol, table, blockquote), figcaption) a:hover { color: var(--link); text-decoration-color: currentColor; }
+.back:hover { color: var(--link); }
+
+@media (max-width: 860px) { .side { margin-bottom: 32px; padding-bottom: 0; border-bottom: 0; } .side .about-link { margin: 0; } }
+.post-body > table { font-size: 14px; }

@@ -11,23 +11,19 @@ kramdown:
 highlighter: rouge
 google_analytics: G-W2HC2LW3XH
 post_categories:
-  - key: cs-basics
-    name: CS Basics
-  - key: project
-    name: Project
-  - key: industry
-    name: Industry
+  # Posts in "general" have no menu item; they only show under "all".
   - key: wallet-pay
     name: Wallet & Pay
-  - key: general
-    name: General
+    also: industry
+  - key: project
+    name: Project
+  - key: cs-basics
+    name: CS Basics
 links:
   - name: GitHub
     url: https://github.com/joonselim
   - name: LinkedIn
     url: https://www.linkedin.com/in/joonse-lim/
-  # - name: Portfolio
-  #   url: https://portfolio-web-beta-lovat.vercel.app/
 exclude:
   - README.md
   - .claude

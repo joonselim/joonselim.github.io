@@ -3,12 +3,11 @@ layout: default
 ---
 <article class="post">
   <header class="post-header">
-    {% if page.categories.size > 0 %}<p class="post-category">{% for key in page.categories %}{% assign cat = site.post_categories | where: "key", key | first %}{% if cat %}<a class="tag" href="{{ '/' | relative_url }}#{{ cat.key }}">{{ cat.name }}</a>{% endif %}{% endfor %}</p>{% endif %}
     <h1>{{ page.title }}</h1>
     <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%b %-d, %Y' }}</time>
   </header>
   <div class="post-body">
     {{ content }}
   </div>
-  <a class="back" href="{{ '/' | relative_url }}">← All posts</a>
+  <a class="back" href="{{ '/' | relative_url }}">← all posts</a>
 </article>
