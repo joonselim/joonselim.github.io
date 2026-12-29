@@ -1,0 +1,18 @@
+/* LeetCode 3530 post: greedy vs best order loop. Builds on dp.css. */
+.tp-graph { display: block; width: 100%; height: auto; max-width: 500px; margin: 0 auto 10px; }
+.tp-graph line { stroke: var(--muted); stroke-width: 1; }
+.tp-graph .tp-head { fill: var(--muted); }
+.tp-graph rect { fill: var(--bg); stroke: var(--muted); stroke-width: 1; transition: fill .3s, stroke .3s; }
+.tp-graph text { fill: var(--text); font: 15px ui-monospace, "SF Mono", Menlo, monospace; dominant-baseline: central; }
+.tp-graph .id { font-weight: 700; }
+.tp-graph .sc { fill: var(--muted); text-anchor: end; }
+.tp-graph .done rect { fill: color-mix(in srgb, var(--accent) 12%, var(--bg)); stroke: var(--accent); stroke-width: 1.5; }
+.tp-head-row { display: flex; justify-content: space-between; font: 13px var(--dp-mono); margin: 10px 0 4px; }
+.tp-head-row span:last-child { transition: opacity .3s; }
+.tp-order { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+.tp-cell { border: 1px solid var(--rule); border-radius: 4px; text-align: center; padding: 4px 0; }
+.tp-cell b { display: block; font: 700 15px var(--dp-mono); }
+.tp-cell small { font: 10px var(--dp-mono); color: var(--muted); }
+.tp-cell b, .tp-cell small, .tp-hide { transition: opacity .3s; }
+.tp-cell:not(.on) b, .tp-cell:not(.on) small, .tp-hide { opacity: 0; }
+.tp-cell.three.on { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--bg)); }
