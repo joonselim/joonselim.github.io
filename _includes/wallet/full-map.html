@@ -1,0 +1,171 @@
+<style>
+.wm { overflow-x: auto; margin: 28px 0; }
+.wm-map { min-width: 900px; font-size: 14px; line-height: 1.45; }
+.wm-map * { box-sizing: border-box; min-width: 0; }
+.wm-map b { font-weight: 500; }
+.wm-map small { display: inline-block; font-size: 13px; font-weight: 400; color: var(--muted); }
+.post-body .wm-map a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+.post-body .wm-map a:hover { color: var(--accent); }
+.wm-t { font-size: 16px; font-weight: 600; }
+.wm-wallet { border: 1.25px dashed var(--muted); padding: 16px 18px 20px; }
+.wm-wallet > .wm-t { margin-bottom: 14px; }
+.wm-cards { display: grid; grid-template-columns: 1fr 1fr 64px 1fr 1fr; column-gap: 12px; }
+.wm-rail { display: grid; grid-template-columns: 1fr 62px 1fr 62px 1fr 62px 1fr; column-gap: 4px; padding: 0 18px; }
+.wm-box { border: 1.25px solid var(--text); padding: 12px 13px; }
+.wm-pay { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--bg)); }
+.wm-end { align-self: end; }
+.wm-l { display: grid; gap: 5px; margin-top: 8px; }
+.wm-wide .wm-l { grid-template-columns: repeat(3, 1fr); }
+.wm-sav .wm-l { grid-template-columns: repeat(2, 1fr); }
+.wm-io, .wm-c { color: var(--accent); }
+.wm-box:not(.wm-sav) div:not(.wm-io) + .wm-io { border-top: 1px solid var(--rule); padding-top: 6px; }
+.wm-v, .wm-h { position: relative; font-size: 13px; }
+.wm-v { height: 44px; }
+.wm-h { height: 20px; align-self: center; }
+.wm-v::before, .wm-h::before, .wm-v::after, .wm-h::after, .wm-v i { content: ""; position: absolute; }
+.wm-v::before { left: 50%; top: 3px; bottom: 5px; border-left: 1.25px solid; }
+.wm-h::before { top: 50%; left: 2px; right: 5px; border-top: 1.25px solid; }
+.wm-v::after, .wm-h::after, .wm-v i { border: 5px solid transparent; }
+.wm-v::after, .wm-v i { left: calc(50% - 4.4px); bottom: 0; border-top: 8px solid; border-bottom: 0; }
+.wm-up::after { top: 0; bottom: auto; border-top: 0; border-bottom: 8px solid; }
+.wm-h::after { right: 0; top: calc(50% - 4.4px); border-left: 8px solid; border-right: 0; }
+.wm-v span { position: absolute; left: calc(50% + 10px); top: 12px; line-height: 20px; white-space: nowrap; }
+.wm-h span { position: absolute; left: 0; right: 0; bottom: calc(50% + 5px); line-height: 17px; text-align: center; }
+.wm-back { margin: 14px 18px 0; padding-top: 8px; border-top: 1.25px dashed var(--muted); color: var(--muted); text-align: center; }
+/* The map is wider than the text, so the bottom fade has to be too. */
+@media (min-width: 861px) { .site-footer { width: min(1000px, calc(100vw - 247px)); } }
+</style>
+<div class="wm" tabindex="0" role="region" aria-label="Apple Wallet full map"><div class="wm-map">
+<div class="wm-wallet">
+  <div class="wm-t">Apple Wallet</div>
+  <div class="wm-cards">
+    <span></span><div class="wm-box wm-sav" style="grid-column:2/5">
+    <div class="wm-t">Savings</div>
+    <div class="wm-l">
+      <div><b>Interest</b> <small>(on Daily Cash too)</small></div>
+      <div><b>Bank</b> <small>(Goldman Sachs)</small></div>
+      <div><b>Who</b> <small>(Apple Card users)</small></div>
+      <div><b>Paying</b> <small>(not directly)</small></div>
+      <div class="wm-io">↔ <b>Bank account</b> <small>(add money, withdraw)</small></div>
+    </div>
+  </div><span></span>
+    <span></span><div class="wm-v wm-up wm-c"><span>Daily Cash</span></div><span></span><div class="wm-v wm-up wm-c"><i></i><span>transfer</span></div><span></span>
+    <div class="wm-box wm-end">
+    <div class="wm-t">Bank cards <small>(credit, debit)</small></div>
+    <div class="wm-l">
+      <div><b>FPAN</b> <small>(the real card number)</small></div>
+      <div><a href="{{ '/posts/one-card-different-numbers/' | relative_url }}">DPAN</a> <small>(device-only number)</small></div>
+      <div><b>Key</b> <small>(for the one-time code)</small></div>
+      <div><b>Limits, rewards</b> <small>(set by the bank)</small></div>
+      <div class="wm-io">← <b>Plastic card</b> <small>(bank approves)</small></div>
+    </div>
+  </div><div class="wm-box">
+    <div class="wm-t">Apple Card <small>(credit card)</small></div>
+    <div class="wm-l">
+      <div><b>Apple Pay</b> <small>(2% back)</small></div>
+      <div><b>Apple, select stores</b> <small>(3% back)</small></div>
+      <div><b>Titanium card</b> <small>(physical card, 1% back)</small></div>
+      <div><b>Virtual card number</b> <small>(for online)</small></div>
+      <div><b>Installments</b> <small>(Apple products, no interest)</small></div>
+      <div><b>Network</b> <small>(Mastercard)</small></div>
+      <div><b>Bank</b> <small>(Goldman Sachs)</small></div>
+      <div><b>Next bank</b> <small>(Chase, around 2028)</small></div>
+    </div>
+  </div>
+    <div class="wm-h wm-c"><span>Daily Cash</span></div>
+    <div class="wm-box">
+    <div class="wm-t">Apple Cash <small>(prepaid)</small></div>
+    <div class="wm-l">
+      <div><b>Bank</b> <small>(Green Dot Bank)</small></div>
+      <div><b>Tap to Cash</b> <small>(phone to phone)</small></div>
+      <div><b>Auto reload</b> <small>(when the balance is low)</small></div>
+      <div><b>Virtual card number</b> <small>(online, Visa)</small></div>
+      <div><b>Apple Cash Family</b> <small>(under 18)</small></div>
+      <div class="wm-io">← <b>Debit card</b> <small>(add money, $10 or more)</small></div>
+      <div class="wm-io">↔ <b>Friends</b> <small>(Messages, Wallet)</small></div>
+      <div class="wm-io">→ <b>Bank account</b> <small>(1-3 business days, free)</small></div>
+      <div class="wm-io">→ <b>Debit card</b> <small>(right away, 1.7%)</small></div>
+    </div>
+  </div><div class="wm-box wm-end">
+    <div class="wm-t">Everything else</div>
+    <div class="wm-l">
+      <div><a href="{{ '/posts/adding-passes/' | relative_url }}">Boarding passes, tickets</a> <small>(signed files)</small></div>
+      <div><a href="{{ '/posts/nfc-vs-uwb-car-keys/' | relative_url }}">Car keys</a> <small>(NFC, UWB)</small></div>
+      <div><a href="{{ '/posts/drivers-licenses-in-apple-wallet/' | relative_url }}">Driver's licenses</a> <small>(digital ID)</small></div>
+      <div><a href="{{ '/posts/express-mode-at-0-battery/' | relative_url }}">Transit cards</a> <small>(Express Mode)</small></div>
+      <div class="wm-io">← <b>Apps, web, email</b> <small>(adding a pass)</small></div>
+      <div class="wm-io">→ <b>Gates, cars</b> <small>(tap or show)</small></div>
+    </div>
+  </div>
+    <div class="wm-v"></div><div class="wm-v"></div><span></span><div class="wm-v"></div><span></span>
+    <div class="wm-box wm-pay wm-wide" style="grid-column:1/5">
+    <div class="wm-t">Apple Pay</div>
+    <div class="wm-l">
+      <div><a href="{{ '/posts/how-iphone-picks-the-right-card/' | relative_url }}">Picking the card</a> <small>(ECP)</small></div>
+      <div><b>Verifying</b> <small>(Face ID, Touch ID, passcode)</small></div>
+      <div><a href="{{ '/posts/se-vs-hce/' | relative_url }}">Secure Element</a> <small>(stores DPAN and key)</small></div>
+      <div><b>One-time code</b> <small>(cryptogram)</small></div>
+      <div><a href="{{ '/posts/creating-an-apple-pay-session/' | relative_url }}">Paying online</a> <small>(session)</small></div>
+      <div><a href="{{ '/posts/kakao-bank-joins-apple-pay/' | relative_url }}">Apple's fee</a> <small>(paid by the issuer)</small></div>
+    </div>
+  </div>
+  </div>
+</div>
+<div class="wm-rail"><div class="wm-v"><span>DPAN + one-time code</span></div></div>
+<div class="wm-rail">
+  <div class="wm-box">
+    <div class="wm-t">Store</div>
+    <div class="wm-l">
+      <div><b>Terminal</b> <small>(NFC)</small></div>
+      <div><a href="{{ '/posts/creating-an-apple-pay-session/' | relative_url }}">Apps, websites</a> <small>(Apple Pay button)</small></div>
+      <div><b>Tap to Pay on iPhone</b> <small>(iPhone as terminal)</small></div>
+      <div><a href="{{ '/posts/one-card-different-numbers/' | relative_url }}">Receipt</a> <small>(last 4 of the DPAN)</small></div>
+    </div>
+  </div><div class="wm-h"><span>request</span></div>
+  <div class="wm-box">
+    <div class="wm-t">Acquirer <small>(the store's bank)</small></div>
+    <div class="wm-l">
+      <div><b>Passing requests</b> <small>(and answers)</small></div>
+      <div><b>Processors</b> <small>(like Stripe)</small></div>
+      <div><b>Settlement</b> <small>(payout to the store)</small></div>
+      <div><b>Fees</b> <small>(paid by the store)</small></div>
+      <div><b>Refunds</b> <small>(the same way back)</small></div>
+    </div>
+  </div><div class="wm-h"><span>request</span></div>
+  <div class="wm-box">
+    <div class="wm-t">Network</div>
+    <div class="wm-l">
+      <div><b>Companies</b> <small>(Visa, Mastercard)</small></div>
+      <div><a href="{{ '/posts/one-card-different-numbers/' | relative_url }}">Token service (TSP)</a> <small>(DPAN → FPAN)</small></div>
+      <div><b>Checking the code</b> <small>(network or issuer)</small></div>
+      <div><b>Rules</b> <small>(fees, disputes)</small></div>
+    </div>
+  </div><div class="wm-h"><span>FPAN</span></div>
+  <div class="wm-box">
+    <div class="wm-t">Issuer <small>(the card's bank)</small></div>
+    <div class="wm-l">
+      <div><b>Approval</b> <small>(limit, balance)</small></div>
+      <div><b>Bank cards</b> <small>(like Chase)</small></div>
+      <div><b>Apple Card</b> <small>(Goldman Sachs)</small></div>
+      <div><b>Apple Cash</b> <small>(Green Dot Bank)</small></div>
+      <div><b>Billing</b> <small>(credit cards, later)</small></div>
+      <div><b>Disputes</b> <small>(unknown charges)</small></div>
+    </div>
+  </div>
+</div>
+<div class="wm-back">← The approval or decline comes back the same way</div>
+</div></div>
+<script>
+(function () {
+  // Use the empty space on the right, then shrink a little to fit. On phones it scrolls sideways.
+  var box = document.querySelector('.wm'), map = box.firstElementChild;
+  function fit() {
+    var room = document.documentElement.clientWidth - box.getBoundingClientRect().left - 24;
+    box.style.width = Math.max(box.parentNode.clientWidth, Math.min(1000, room)) + 'px';
+    var z = box.clientWidth / 900;
+    map.style.zoom = z < 1 && z > .76 ? z : 1;
+  }
+  fit();
+  addEventListener('resize', fit);
+})();
+</script>
