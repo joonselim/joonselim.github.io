@@ -1,0 +1,35 @@
+<figure class="fig">
+  <svg viewBox="0 0 664 114" role="img" aria-label="Development order: PRD by all 3 AIs, then spec, IA and DB by my Claude, then design system and mockups by Inseok's Claude, then build by my Claude">
+    <rect class="box" x="0.0" y="2" width="80" height="52" rx="4"/>
+    <text class="t-b" x="40.0" y="33" text-anchor="middle">PRD</text>
+    <path class="ln" d="M80.0 28h10.3"/><path class="head" d="M97.3 28l-7 -4v8z"/>
+    <rect class="box" x="97.3" y="2" width="80" height="52" rx="4"/>
+    <text class="t-b" x="137.3" y="33" text-anchor="middle">Spec</text>
+    <path class="ln" d="M177.3 28h10.3"/><path class="head" d="M194.7 28l-7 -4v8z"/>
+    <rect class="box" x="194.7" y="2" width="80" height="52" rx="4"/>
+    <text class="t-b" x="234.7" y="33" text-anchor="middle">IA</text>
+    <path class="ln" d="M274.7 28h10.3"/><path class="head" d="M292.0 28l-7 -4v8z"/>
+    <rect class="box" x="292.0" y="2" width="80" height="52" rx="4"/>
+    <text class="t-b" x="332.0" y="33" text-anchor="middle">DB</text>
+    <path class="ln" d="M372.0 28h10.3"/><path class="head" d="M389.3 28l-7 -4v8z"/>
+    <rect class="box" x="389.3" y="2" width="80" height="52" rx="4"/>
+    <text class="t-b" x="429.3" y="25" text-anchor="middle">Design</text>
+    <text class="t-b" x="429.3" y="42" text-anchor="middle">system</text>
+    <path class="ln" d="M469.3 28h10.3"/><path class="head" d="M486.7 28l-7 -4v8z"/>
+    <rect class="box" x="486.7" y="2" width="80" height="52" rx="4"/>
+    <text class="t-b" x="526.7" y="33" text-anchor="middle">Mockups</text>
+    <path class="ln" d="M566.7 28h10.3"/><path class="head" d="M584.0 28l-7 -4v8z"/>
+    <rect class="box-a" x="584.0" y="2" width="80" height="52" rx="4"/>
+    <text class="t-b t-a" x="624.0" y="33" text-anchor="middle">Build</text>
+    <path class="ln-m" d="M0.0 64v6H80.0v-6"/>
+    <text x="40.0" y="90" text-anchor="middle">all 3 AIs</text>
+    <path class="ln-m" d="M97.3 64v6H372.0v-6"/>
+    <text x="234.7" y="90" text-anchor="middle">my Claude</text>
+    <text class="t-m" x="234.7" y="108" text-anchor="middle">checked by Inseok's</text>
+    <path class="ln-m" d="M389.3 64v6H566.7v-6"/>
+    <text x="478.0" y="90" text-anchor="middle">Inseok's Claude</text>
+    <text class="t-m" x="478.0" y="108" text-anchor="middle">checked by mine and Juno's</text>
+    <path class="ln-m" d="M584.0 64v6H664.0v-6"/>
+    <text x="624.0" y="90" text-anchor="middle">my Claude</text>
+  </svg>
+</figure>
